@@ -58,8 +58,34 @@
       "first_observed_at": "2026-11-24T09:09:39.774638Z",
       "last_observed_at": "2026-11-24T09:09:39.774638Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-11-29T06:33:35.090051Z",
+      "title": "TC 198 Majapahit Terracotta Kala head brick",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 4000.0,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Indonesia (Majapahit terracotta)",
+      "source_url": "https://balique.com/collections/arts-of-indonesia-balique/products/tc-198-majapahit-terracotta-kala-head-brick",
+      "final_url": "https://balique.com/collections/arts-of-indonesia-balique/products/tc-198-majapahit-terracotta-kala-head-brick",
+      "source_status": "REMOVED",
+      "http_status": 404,
+      "content_hash": "",
+      "etag": "W/\"sfr:computation:v2:c011090bead46c0b65b14fcb134f5ac4c4bd9b5c19354a4a5f104db15edec5b9:441dc0e4f8ce6816717486275b1a452b\"",
+      "last_modified": "",
+      "snapshot_signature": "fe9f47476777f94e9e7ecc51986d78d311e90cc2001056b3d34607dfa9943595",
+      "first_observed_at": "2026-11-29T06:33:35.090051Z",
+      "last_observed_at": "2026-11-29T06:33:35.090051Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-11-24T09:09:39.774638Z",
-  "snapshot_count": 2
+  "updated_at": "2026-11-29T06:33:35.090051Z",
+  "snapshot_count": 3
 }

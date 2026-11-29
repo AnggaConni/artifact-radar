@@ -348,8 +348,34 @@
       "first_observed_at": "2026-11-24T09:09:36.680146Z",
       "last_observed_at": "2026-11-24T09:09:36.680146Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-11-29T06:33:32.671229Z",
+      "title": "AN ATTIC RED-FIGURED KYLIX, ATTRIBUTED TO DOURIS AS PAINTER AND TO PYTHON AS POTTER CIRCA 480 B.C.",
+      "page_title": "Christie's Auction Calendar: Upcoming Auctions & Events",
+      "page_description": "Explore upcoming auctions and events at Christie’s. Browse a global calendar of fine art, luxury collectibles, and jewellery available live and online.",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "      Happening now       Special Exhibition    18–29 NOV 2026    Modern South Asian Art: Highlights from the Dabriwala Collection             Hong Kong        Explore                            Footer              © Christie's 2026                                                                                                                                ",
+      "price_usd": 1766000,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Attica, Greece",
+      "source_url": "https://www.christies.com/lot/lot-6294719",
+      "final_url": "https://www.christies.com/en/calendar",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "6ce50cb1fe2594b8bb1366309dd9e39c8895776b5af4fe639b58f6b4ce32cfad",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "b091bf4ae517dc20aab07f39fd1cdf48df02cd2fa9dac9fc1124aa3fcd3043cd",
+      "first_observed_at": "2026-11-29T06:33:32.671229Z",
+      "last_observed_at": "2026-11-29T06:33:32.671229Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-11-24T09:09:36.680146Z",
-  "snapshot_count": 10
+  "updated_at": "2026-11-29T06:33:32.671229Z",
+  "snapshot_count": 11
 }

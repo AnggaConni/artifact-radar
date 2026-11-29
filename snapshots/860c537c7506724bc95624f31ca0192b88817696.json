@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "description": "Structured observation snapshots for Artifact Radar. Snapshots record observed page metadata and do not establish intent or wrongdoing."
+  },
+  "fingerprint": "860c537c7506724bc95624f31ca0192b88817696",
+  "observations": [
+    {
+      "observed_at": "2026-11-29T06:33:39.568742Z",
+      "title": "Bronze crested helmet - Villanovan - Geometric",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Villanovan (Italy)",
+      "source_url": "https://www.metmuseum.org/art/collection/search/247959",
+      "final_url": "https://www.metmuseum.org/art/collection/search/247959",
+      "source_status": "UNAVAILABLE",
+      "http_status": 429,
+      "content_hash": "",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "b21b1348d8a441756745aa6b140117f152dc054c8e9e62f1891da01b09a75c75",
+      "first_observed_at": "2026-11-29T06:33:39.568742Z",
+      "last_observed_at": "2026-11-29T06:33:39.568742Z",
+      "observations_seen": 1
+    }
+  ],
+  "updated_at": "2026-11-29T06:33:39.568742Z",
+  "snapshot_count": 1
+}

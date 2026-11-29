@@ -140,8 +140,34 @@
       "first_observed_at": "2026-10-11T04:59:39.220774Z",
       "last_observed_at": "2026-11-24T09:09:19.666056Z",
       "observations_seen": 11
+    },
+    {
+      "observed_at": "2026-11-29T06:33:19.878978Z",
+      "title": "War Club, Fiji | The Scholar's Feast: The Rosman Rubel Collection | 2021",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": true,
+      "risk_score": 4,
+      "ai_risk_score": null,
+      "origin_region": "Fiji",
+      "source_url": "https://www.sothebys.com/en/buy/auction/2021/the-scholars-feast-the-rosman-rubel-collection/war-club-fiji",
+      "final_url": "https://www.sothebys.com/en/buy/auction/2021/the-scholars-feast-the-rosman-rubel-collection/war-club-fiji",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "1f486d7a539a67fa707fc35e3778932f11f7ffae9d454e37e233f410354cd64c",
+      "etag": "\"styh96gcud5iyn\"",
+      "last_modified": "",
+      "snapshot_signature": "549d61b8ffd2cf258b3a7b645878db09bbc403d8426ffaf714ac1bddb8e85153",
+      "first_observed_at": "2026-11-29T06:33:19.878978Z",
+      "last_observed_at": "2026-11-29T06:33:19.878978Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-11-24T09:09:19.666056Z",
-  "snapshot_count": 5
+  "updated_at": "2026-11-29T06:33:19.878978Z",
+  "snapshot_count": 6
 }

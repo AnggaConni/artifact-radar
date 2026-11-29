@@ -58,8 +58,36 @@
       "first_observed_at": "2026-11-24T09:09:29.208733Z",
       "last_observed_at": "2026-11-24T09:09:29.208733Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-11-29T06:33:26.485938Z",
+      "title": "Cambodia celebrates return of 'priceless' stolen centuries-old artifacts | PBS News",
+      "page_title": "Cambodia celebrates return of 'priceless' stolen centuries-old artifacts",
+      "page_description": "The celebration Friday was led by Prime Minister Hun Sen, who offered thanks for their return and appealed for further efforts to retrieve such stolen treasures.",
+      "image_urls": [
+        "https://d3i6fh83elv35t.cloudfront.net/static/2023/03/2023-03-17T085719Z_3_LOP813117032023RP1_RTRMADP_BASEIMAGE-960X540_CAMBODIA-BRITAIN-ARTIFACTS.jpg"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "du and Buddhist statues, as well as ancient jewelry from the once-mighty empire of Angkor. \n In February, a spectacular collection of jewelry was returned to Cambodia from the estate of antiquities collector and dealer Douglas Latchford, who was accused of buying and selling looted artifacts. The 77 pieces of jewelry included crowns, necklaces, bracelets, be",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 9,
+      "ai_risk_score": null,
+      "origin_region": "Southeast Asia (Cambodia)",
+      "source_url": "https://www.pbs.org/newshour/world/cambodia-celebrates-return-of-priceless-stolen-centuries-old-artifacts",
+      "final_url": "https://www.pbs.org/newshour/world/cambodia-celebrates-return-of-priceless-stolen-centuries-old-artifacts",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "5405a7ca8de039a7240ea4fd439b5464516e73538c80ee63e66327c5b3fe8a31",
+      "etag": "W/\"06867582b5a5e81a2912e271d057a30f\"",
+      "last_modified": "Sun, 29 Nov 2026 06:33:27 GMT",
+      "snapshot_signature": "1f71efa4d99817f605e3829848eafefa6139e78d4ba467ad87e2b8882be28016",
+      "first_observed_at": "2026-11-29T06:33:26.485938Z",
+      "last_observed_at": "2026-11-29T06:33:26.485938Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-11-24T09:09:29.208733Z",
-  "snapshot_count": 2
+  "updated_at": "2026-11-29T06:33:26.485938Z",
+  "snapshot_count": 3
 }

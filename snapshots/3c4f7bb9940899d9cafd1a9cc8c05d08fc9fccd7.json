@@ -62,10 +62,10 @@
       "last_modified": "",
       "snapshot_signature": "186f5828820f349f009e57ac642cbf36e8958934455d21c5423f9f4b4401db82",
       "first_observed_at": "2026-11-24T09:09:38.852532Z",
-      "last_observed_at": "2026-11-24T09:09:38.852532Z",
-      "observations_seen": 1
+      "last_observed_at": "2026-11-29T06:33:34.430291Z",
+      "observations_seen": 2
     }
   ],
-  "updated_at": "2026-11-24T09:09:38.852532Z",
+  "updated_at": "2026-11-29T06:33:34.430291Z",
   "snapshot_count": 2
 }

@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "description": "Structured observation snapshots for Artifact Radar. Snapshots record observed page metadata and do not establish intent or wrongdoing."
+  },
+  "fingerprint": "6c46acc04bdd5f30f91ddb7aec0c25d2acbfef68",
+  "observations": [
+    {
+      "observed_at": "2026-11-29T06:33:39.486908Z",
+      "title": "Villanovan Sanguisuga Bronze Fibula for sale at auction on 6th February",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": true,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Northern Italy",
+      "source_url": "https://www.bidsquare.com/auctions/artemis-gallery/villanovan-sanguisuga-bronze-fibula-124134",
+      "final_url": "https://www.bidsquare.com/auctions/artemis-gallery/villanovan-sanguisuga-bronze-fibula-124134",
+      "source_status": "REMOVED",
+      "http_status": 404,
+      "content_hash": "",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "d36973e7c273b6698003d56c0a84ecf5282c9c38796928887077d340df489161",
+      "first_observed_at": "2026-11-29T06:33:39.486908Z",
+      "last_observed_at": "2026-11-29T06:33:39.486908Z",
+      "observations_seen": 1
+    }
+  ],
+  "updated_at": "2026-11-29T06:33:39.486908Z",
+  "snapshot_count": 1
+}

@@ -32,8 +32,34 @@
       "first_observed_at": "2026-11-10T06:42:25.212007Z",
       "last_observed_at": "2026-11-24T09:09:43.212265Z",
       "observations_seen": 4
+    },
+    {
+      "observed_at": "2026-11-29T06:33:38.029231Z",
+      "title": "Roman Mosaic Floor Fragment from Borough Hill",
+      "page_title": "One moment, please...",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Borough Hill, Daventry, UK (Roman Britain)",
+      "source_url": "https://www.daventrymuseum.org.uk/roman-mosaic-floor-fragment-from-borough-hill/",
+      "final_url": "https://www.daventrymuseum.org.uk/roman-mosaic-floor-fragment-from-borough-hill",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "e4e99c9134a3ca5d0ac63db2d995ac8372c1a6cd2cfcce1cbe50f0c809adc1e3",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "6f3f2a2a874da2510b9236765da1ae82de7508d0379e3df1903c515e927451af",
+      "first_observed_at": "2026-11-29T06:33:38.029231Z",
+      "last_observed_at": "2026-11-29T06:33:38.029231Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-11-24T09:09:43.212265Z",
-  "snapshot_count": 1
+  "updated_at": "2026-11-29T06:33:38.029231Z",
+  "snapshot_count": 2
 }

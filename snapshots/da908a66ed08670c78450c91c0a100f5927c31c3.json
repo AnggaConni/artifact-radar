@@ -56,8 +56,34 @@
       "first_observed_at": "2026-11-24T09:09:21.303504Z",
       "last_observed_at": "2026-11-24T09:09:21.303504Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-11-29T06:33:21.439596Z",
+      "title": "Italy Recovers $8.5 Million Artefacts After Tomb Raiders' Facebook Post",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 8500000,
+      "provenance_flag": false,
+      "risk_score": 10,
+      "ai_risk_score": null,
+      "origin_region": "Etruscan (Italy)",
+      "source_url": "https://www.youtube.com/watch?v=some-video-id",
+      "final_url": "https://www.google.com/sorry/index?continue=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dsome-video-id&q=EgQDKp2QGLGOr9gGIjCZaer0J8ghAs1jidhnTzSvK2mkak74KC3jamDdlcDXgvp_bQlFe3lcbA4eleyvKZEyAnJSWgFDYJjb_7eo05DTPw",
+      "source_status": "UNAVAILABLE",
+      "http_status": 429,
+      "content_hash": "",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "342ab2e64d733dfbc2a2e779026dd35095944078a1342067aa5a0dac325291f7",
+      "first_observed_at": "2026-11-29T06:33:21.439596Z",
+      "last_observed_at": "2026-11-29T06:33:21.439596Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-11-24T09:09:21.303504Z",
-  "snapshot_count": 2
+  "updated_at": "2026-11-29T06:33:21.439596Z",
+  "snapshot_count": 3
 }

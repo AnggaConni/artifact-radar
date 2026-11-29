@@ -56,8 +56,34 @@
       "first_observed_at": "2026-11-24T09:09:20.963150Z",
       "last_observed_at": "2026-11-24T09:09:20.963150Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-11-29T06:33:20.907295Z",
+      "title": "EASY WAY SMART device, metals, and cavities detector",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 3750,
+      "provenance_flag": false,
+      "risk_score": 2,
+      "ai_risk_score": null,
+      "origin_region": "N/A (product for finding objects)",
+      "source_url": "https://uigdetectors.com/product/easy-way-smart-device-metals-and-cavities-detector",
+      "final_url": "https://uigdetectors.com/product/easy-way-smart-device-metals-and-cavities-detector",
+      "source_status": "REMOVED",
+      "http_status": 404,
+      "content_hash": "",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "facf5303dbea8100129c28ab40991ed567d526741543a3d47cf2425b04827d62",
+      "first_observed_at": "2026-11-29T06:33:20.907295Z",
+      "last_observed_at": "2026-11-29T06:33:20.907295Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-11-24T09:09:20.963150Z",
-  "snapshot_count": 2
+  "updated_at": "2026-11-29T06:33:20.907295Z",
+  "snapshot_count": 3
 }

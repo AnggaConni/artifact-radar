@@ -58,8 +58,34 @@
       "first_observed_at": "2026-11-24T09:09:39.767942Z",
       "last_observed_at": "2026-11-24T09:09:39.767942Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-11-29T06:33:35.074975Z",
+      "title": "TC 223 Gajah Mada portrait",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 350.0,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Indonesia (Majapahit terracotta implied)",
+      "source_url": "https://balique.com/collections/arts-of-indonesia-balique/products/tc-223-gajah-mada-portrait",
+      "final_url": "https://balique.com/collections/arts-of-indonesia-balique/products/tc-223-gajah-mada-portrait",
+      "source_status": "REMOVED",
+      "http_status": 404,
+      "content_hash": "",
+      "etag": "W/\"sfr:computation:v2:5c2b18f6fd93b24bc57f4946744b3e62dd264c54d1786d7455f1bde05ffda7cf:7d3456a255191f310fb2327b77e73fc6\"",
+      "last_modified": "",
+      "snapshot_signature": "c7d65d7046799aa5697b2a7ed34ca2d4c96fe227a442c4c0a9bee333e0e1eb60",
+      "first_observed_at": "2026-11-29T06:33:35.074975Z",
+      "last_observed_at": "2026-11-29T06:33:35.074975Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-11-24T09:09:39.767942Z",
-  "snapshot_count": 2
+  "updated_at": "2026-11-29T06:33:35.074975Z",
+  "snapshot_count": 3
 }

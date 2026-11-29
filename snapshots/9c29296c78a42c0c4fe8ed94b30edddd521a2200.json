@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "description": "Structured observation snapshots for Artifact Radar. Snapshots record observed page metadata and do not establish intent or wrongdoing."
+  },
+  "fingerprint": "9c29296c78a42c0c4fe8ed94b30edddd521a2200",
+  "observations": [
+    {
+      "observed_at": "2026-11-29T06:33:39.863518Z",
+      "title": "Bronze Villanovan Helmet",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 180000,
+      "provenance_flag": true,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Villanovan (Italy)",
+      "source_url": "https://illicit-antiquities.net/artefact/Bronze-Villanovan-Helmet",
+      "final_url": "",
+      "source_status": "UNAVAILABLE",
+      "http_status": null,
+      "content_hash": "",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "15050fc3a2feb7ecaa927d171beaef43ddc6d879556d8a4c33a81f570c6833a5",
+      "first_observed_at": "2026-11-29T06:33:39.863518Z",
+      "last_observed_at": "2026-11-29T06:33:39.863518Z",
+      "observations_seen": 1
+    }
+  ],
+  "updated_at": "2026-11-29T06:33:39.863518Z",
+  "snapshot_count": 1
+}

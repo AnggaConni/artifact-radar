@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "description": "Structured observation snapshots for Artifact Radar. Snapshots record observed page metadata and do not establish intent or wrongdoing."
+  },
+  "fingerprint": "7de185ad37948b5739b47de92bc4f3c6421ab0f3",
+  "observations": [
+    {
+      "observed_at": "2026-11-29T06:33:39.610974Z",
+      "title": "Bronze situla (bucket) - Villanovan",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Villanovan (Italy)",
+      "source_url": "https://www.metmuseum.org/art/collection/search/248003",
+      "final_url": "https://www.metmuseum.org/art/collection/search/248003",
+      "source_status": "UNAVAILABLE",
+      "http_status": 429,
+      "content_hash": "",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "baa8d8b3abf33fcf71243cdf3b10677e60731d11d5517146f81e2c776189e909",
+      "first_observed_at": "2026-11-29T06:33:39.610974Z",
+      "last_observed_at": "2026-11-29T06:33:39.610974Z",
+      "observations_seen": 1
+    }
+  ],
+  "updated_at": "2026-11-29T06:33:39.610974Z",
+  "snapshot_count": 1
+}

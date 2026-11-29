@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "description": "Structured observation snapshots for Artifact Radar. Snapshots record observed page metadata and do not establish intent or wrongdoing."
+  },
+  "fingerprint": "631bdfdf757e477ff7a9d42583a8b6cf253f46f8",
+  "observations": [
+    {
+      "observed_at": "2026-11-29T06:33:39.756388Z",
+      "title": "Fibula",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": true,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Villanovan (Italy)",
+      "source_url": "https://artmuseum.princeton.edu/art/collections/objects/36687",
+      "final_url": "https://artmuseum.princeton.edu/art/collections/objects/36687",
+      "source_status": "UNAVAILABLE",
+      "http_status": 403,
+      "content_hash": "",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "9ff33bd0d78438b3691618ccb1162bb9e6140c30a5ebaca735c5e08ee3149636",
+      "first_observed_at": "2026-11-29T06:33:39.756388Z",
+      "last_observed_at": "2026-11-29T06:33:39.756388Z",
+      "observations_seen": 1
+    }
+  ],
+  "updated_at": "2026-11-29T06:33:39.756388Z",
+  "snapshot_count": 1
+}

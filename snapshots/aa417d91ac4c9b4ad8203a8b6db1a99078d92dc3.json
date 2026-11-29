@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "description": "Structured observation snapshots for Artifact Radar. Snapshots record observed page metadata and do not establish intent or wrongdoing."
+  },
+  "fingerprint": "aa417d91ac4c9b4ad8203a8b6db1a99078d92dc3",
+  "observations": [
+    {
+      "observed_at": "2026-11-29T06:33:39.873794Z",
+      "title": "Returned to Italy 266 artifacts from U.S., Villanovan, Etruscan, Greek and Roman",
+      "page_title": "Returned to Italy 266 artifacts from U.S., Villanovan, Etruscan, Greek and Roman",
+      "page_description": "Carabinieri from the Cultural Heritage Protection Command have returned 266 archaeological artifacts to Italy, ranging from the Villanovan age to the Etruscan civilization, Magna Graecia and the Imperial Roman age.",
+      "image_urls": [
+        "https://www.finestresullarte.info/rivista/immagini/2023/fn/carabinieri-tutela-patrimonio-culturale-266-reperti-da-usa.jpg"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": " return of the goods to the indisputable patrimony of the Italian state. \r\n And  sixty-five artifacts , formerly in the collection at the “Menil Collection Museum” in Houston (USA), in spontaneous restitution by the owner entity to the Ministry of Culture, having been ascertained by the Carabinieri TPC to have come from clandestine excavations in archaeologi",
+      "price_usd": 0,
+      "provenance_flag": true,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Italy",
+      "source_url": "https://www.finestresullarte.info/en/news/returned-to-italy-266-artifacts-from-u-s-villanovan-etruscan-greek-and-roman",
+      "final_url": "https://www.finestresullarte.info/en/archaeology/returned-to-italy-266-artifacts-from-u-s-villanovan-etruscan-greek-and-roman",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "5c64d2c2110059ec3b22ed916be571b6a0ba29e3549fa00561dff2df9386006e",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "74a40858ceee4f95c860138af10179ae651eea6150e5f0c1a2ed8cc84a5eac6f",
+      "first_observed_at": "2026-11-29T06:33:39.873794Z",
+      "last_observed_at": "2026-11-29T06:33:39.873794Z",
+      "observations_seen": 1
+    }
+  ],
+  "updated_at": "2026-11-29T06:33:39.873794Z",
+  "snapshot_count": 1
+}

@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "description": "Structured observation snapshots for Artifact Radar. Snapshots record observed page metadata and do not establish intent or wrongdoing."
+  },
+  "fingerprint": "bffad522cf0816935c2556ea83a5e284f710cb79",
+  "observations": [
+    {
+      "observed_at": "2026-11-29T06:33:40.025533Z",
+      "title": "Bronze bow fibula (safety pin) with four ducks",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Villanovan (Italy)",
+      "source_url": "https://www.metmuseum.org/art/collection/search/248002",
+      "final_url": "https://www.metmuseum.org/art/collection/search/248002",
+      "source_status": "UNAVAILABLE",
+      "http_status": 429,
+      "content_hash": "",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "ea2a61049e9f0231f2ba71d5e5793485668b9c871f821b09b49af43c9ce15e4b",
+      "first_observed_at": "2026-11-29T06:33:40.025533Z",
+      "last_observed_at": "2026-11-29T06:33:40.025533Z",
+      "observations_seen": 1
+    }
+  ],
+  "updated_at": "2026-11-29T06:33:40.025533Z",
+  "snapshot_count": 1
+}
