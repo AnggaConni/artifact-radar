@@ -56,8 +56,34 @@
       "first_observed_at": "2026-11-24T09:09:28.870737Z",
       "last_observed_at": "2026-11-29T06:33:26.354143Z",
       "observations_seen": 2
+    },
+    {
+      "observed_at": "2026-12-04T00:30:10.939640Z",
+      "title": "The Looting of Cambodian Antiquities (video)",
+      "page_title": "Khan Academy",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 8,
+      "ai_risk_score": null,
+      "origin_region": "Southeast Asia (Cambodia)",
+      "source_url": "https://www.khanacademy.org/humanities/ap-art-history/south-east-asia/a/the-looting-of-cambodian-antiquities",
+      "final_url": "https://www.khanacademy.org/humanities/ap-art-history/south-east-asia/a/the-looting-of-cambodian-antiquities",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "e2541ef89445e200af182d0065537c8ad030f5346c2e15f3af265245dee6a392",
+      "etag": "W/\"2be1da1b3698222b63bb27c7ebfec8b9\"",
+      "last_modified": "Fri, 04 Dec 2026 00:08:57 GMT",
+      "snapshot_signature": "e871ede7b569ac1e715dcd3f8fb426066487840ce41353961a791db0a63c11c0",
+      "first_observed_at": "2026-12-04T00:30:10.939640Z",
+      "last_observed_at": "2026-12-04T00:30:10.939640Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-11-29T06:33:26.354143Z",
-  "snapshot_count": 2
+  "updated_at": "2026-12-04T00:30:10.939640Z",
+  "snapshot_count": 3
 }

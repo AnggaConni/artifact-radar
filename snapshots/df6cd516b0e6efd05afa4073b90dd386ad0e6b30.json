@@ -32,8 +32,36 @@
       "first_observed_at": "2026-09-26T14:54:11.580579Z",
       "last_observed_at": "2026-11-29T06:33:30.140860Z",
       "observations_seen": 15
+    },
+    {
+      "observed_at": "2026-12-04T00:30:14.930003Z",
+      "title": "The Asante Gold Weights - Penn Museum",
+      "page_title": "The Asante Gold Weights | Expedition Magazine",
+      "page_description": "<p>Within the glass cases in the Africa Galleries, they appear as miniaturized trophies, toys, or jewelry, but these beautifully crafted […]</p>",
+      "image_urls": [
+        "/apple-touch-icon.png"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "ding states under a centralized government and judiciary system. It is their kingdom that the Penn Museum’s gold weight collection represents. \n The term “gold” weight is a bit of a misnomer. While they are used to measure gold dust and nuggets, they are actually cast from brass. There are two primary ways the Asante produced their brass objects. In direct c",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Ghana (Asante/Ashanti kingdom)",
+      "source_url": "https://www.penn.museum/sites/expedition/the-asante-gold-weights/",
+      "final_url": "https://www.penn.museum/sites/expedition/the-asante-gold-weights",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "9677ffdbe81c2a1a04e12a1d30333d36a81f4e63d9e4c2c4821b37c228ea8148",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "99ca6bd144da69d1ccdec5b395ed2f1e86c3049dbb2b19cc24f4e2f02c100cd5",
+      "first_observed_at": "2026-12-04T00:30:14.930003Z",
+      "last_observed_at": "2026-12-04T00:30:14.930003Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-11-29T06:33:30.140860Z",
-  "snapshot_count": 1
+  "updated_at": "2026-12-04T00:30:14.930003Z",
+  "snapshot_count": 2
 }

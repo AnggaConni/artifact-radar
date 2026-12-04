@@ -56,8 +56,34 @@
       "first_observed_at": "2026-11-29T06:33:30.541253Z",
       "last_observed_at": "2026-11-29T06:33:30.541253Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-04T00:30:15.328709Z",
+      "title": "Akan Ashanti Gold Weights FOR SALE!",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 1,
+      "ai_risk_score": 0,
+      "origin_region": "West Africa (Akan Ashanti)",
+      "source_url": "https://www.picclick.com/akan-ashanti-gold-weights-for-sale.html",
+      "final_url": "https://picclick.com/akan-ashanti-gold-weights-for-sale.html",
+      "source_status": "UNAVAILABLE",
+      "http_status": 403,
+      "content_hash": "",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "4fce81aaed78a955db577f7fa302ec773cf8fa7220b79aa1c7351e9360734283",
+      "first_observed_at": "2026-12-04T00:30:15.328709Z",
+      "last_observed_at": "2026-12-04T00:30:15.328709Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-11-29T06:33:30.541253Z",
-  "snapshot_count": 2
+  "updated_at": "2026-12-04T00:30:15.328709Z",
+  "snapshot_count": 3
 }

@@ -60,8 +60,36 @@
       "first_observed_at": "2026-11-19T06:44:05.676444Z",
       "last_observed_at": "2026-11-29T06:33:27.782641Z",
       "observations_seen": 3
+    },
+    {
+      "observed_at": "2026-12-04T00:30:12.382278Z",
+      "title": "Khmerfigur (Khmer figure)",
+      "page_title": "One of the leading auction houses in Europe | HAMPEL Fine Art Auctions Munich",
+      "page_description": "One of the leading auction houses in Europe. Auctions of high quality art objects & collections. Safe expertise. Spring Auctions 2027, Thursday, 18 March 2027, Consignments deadline Early February 2027",
+      "image_urls": [
+        "Illustration"
+      ],
+      "page_price_text": "0",
+      "page_price_currency": "EUR",
+      "provenance_excerpt": "ry auction via  livestream  from all around the world. \n\n\t\t\t Benefit from our expertise and have your art objects, your collection or  estate valued free of charge at any time . Our acquisition staff in Italy, France, the Netherlands, Spain, Monaco, Austria and the USA are always on the lookout for exquisite objects for our auctions. \n\n\t\t\t Our experts look f",
+      "price_usd": 0,
+      "provenance_flag": true,
+      "risk_score": 3,
+      "ai_risk_score": null,
+      "origin_region": "Southeast Asia (Cambodia)",
+      "source_url": "https://www.hampel-auctions.com/en/item-283-1022161.html",
+      "final_url": "https://www.hampel-auctions.com/",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "fa2648a1c66a6938c2d68bb9bba836bbb2f0d0a3aeecc7a4a59d42760bba97dc",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "b41e64c7dfcb0927e3705fac94c061b1d1d62781dc926731aa16daaced4962eb",
+      "first_observed_at": "2026-12-04T00:30:12.382278Z",
+      "last_observed_at": "2026-12-04T00:30:12.382278Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-11-29T06:33:27.782641Z",
-  "snapshot_count": 2
+  "updated_at": "2026-12-04T00:30:12.382278Z",
+  "snapshot_count": 3
 }

@@ -58,8 +58,36 @@
       "first_observed_at": "2026-11-29T06:33:21.769668Z",
       "last_observed_at": "2026-11-29T06:33:21.769668Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-04T00:30:07.045070Z",
+      "title": "The giant Bronze Age ritual dagger found in a field in Norfolk",
+      "page_title": "The giant Bronze Age ritual dagger found in a field in Norfolk",
+      "page_description": "The Rudham Dirk, an oversize Bronze Age ritual dagger that was famously used for years as a doorstop by a Norfolk farmer It is 800 years older than the ancient city of Rome and is even older than the Pharaoh...",
+      "image_urls": [
+        "https://museumcrush.org/wp-content/uploads/2018/03/Rudham_Dirk-1024x683.jpg"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "overed in Norfolk in 1988. \n The National Heritage Memorial Fund paid for the Rudham ritual dagger and it is now in the collection of Norwich Castle Museum and Art Gallery. \n      © Norfolk Museum Service  \n “What makes the Rudham Dirk particularly distinctive is its monumental size,” says Dr Tim Pestell, Senior Curator of Archaeology at the museum, who adds",
+      "price_usd": 0,
+      "provenance_flag": true,
+      "risk_score": 3,
+      "ai_risk_score": null,
+      "origin_region": "Bronze Age (Norfolk, England)",
+      "source_url": "https://museumcrush.org/the-giant-bronze-age-ritual-dagger-found-in-a-field-in-norfolk",
+      "final_url": "https://museumcrush.org/the-giant-bronze-age-ritual-dagger-found-in-a-field-in-norfolk",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "240a0597fe6d5ba46c318342b0ca066d96c4da6b0000442296358bbe6efb6b5c",
+      "etag": "",
+      "last_modified": "Thu, 03 Dec 2026 14:59:13 GMT",
+      "snapshot_signature": "9758033fe2a15cef3c1bc39892601e2fd059fbdb5e86b31e7b1d1111e6f51e56",
+      "first_observed_at": "2026-12-04T00:30:07.045070Z",
+      "last_observed_at": "2026-12-04T00:30:07.045070Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-11-29T06:33:21.769668Z",
-  "snapshot_count": 2
+  "updated_at": "2026-12-04T00:30:07.045070Z",
+  "snapshot_count": 3
 }

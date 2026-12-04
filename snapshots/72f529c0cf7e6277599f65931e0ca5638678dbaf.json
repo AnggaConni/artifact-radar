@@ -32,8 +32,34 @@
       "first_observed_at": "2026-09-26T14:42:22.483490Z",
       "last_observed_at": "2026-11-29T06:33:24.228355Z",
       "observations_seen": 17
+    },
+    {
+      "observed_at": "2026-12-04T00:30:09.611959Z",
+      "title": "Real replica gallery of flame pottery and clay figurines - 縄文ギャラリー「JOMON」",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 1,
+      "ai_risk_score": null,
+      "origin_region": "Japan (replicas)",
+      "source_url": "https://www.jomondoki.jp/",
+      "final_url": "",
+      "source_status": "UNAVAILABLE",
+      "http_status": null,
+      "content_hash": "",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "babde44d7a82909222b48603cb7293a5854a0cadda0191185890ffbdccb69748",
+      "first_observed_at": "2026-12-04T00:30:09.611959Z",
+      "last_observed_at": "2026-12-04T00:30:09.611959Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-11-29T06:33:24.228355Z",
-  "snapshot_count": 1
+  "updated_at": "2026-12-04T00:30:09.611959Z",
+  "snapshot_count": 2
 }

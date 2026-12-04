@@ -58,8 +58,36 @@
       "first_observed_at": "2026-11-24T09:09:18.590291Z",
       "last_observed_at": "2026-11-29T06:33:18.787516Z",
       "observations_seen": 2
+    },
+    {
+      "observed_at": "2026-12-04T00:30:03.292905Z",
+      "title": "The secrets of Tiwanaku, revealed by a drone | The UNESCO Courier",
+      "page_title": "The UNESCO Courier | The UNESCO Courier",
+      "page_description": "UNESCO’s magazine – bringing you local perspectives on global issues since 1948. Available in 6+ languages.",
+      "image_urls": [
+        "https://courier.unesco.org/sites/default/files/styles/best_image/public/2022-03/Header-UNESCO-v02-Shade.png.webp?itok=DCwEsGBN"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": " Approved programme and budget 2024-2025 (42 C/5)         Resources     Documents     UNESDOC - Digital library     Art Collection     Multimedia archives     Archives     UNESCO Courier     Official Photo Gallery     Basic Texts       Databases and Statistics     Core data portal     key data     Observatory of killed Journalists     UNESCO Institute for St",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 1,
+      "ai_risk_score": null,
+      "origin_region": "Bolivia",
+      "source_url": "https://en.unesco.org/courier/2018-2/secrets-tiwanaku-revealed-drone",
+      "final_url": "https://courier.unesco.org/en",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "67052cf670749809843103be6088567e76badac63cf7123ae0ee1be4d5c91d1e",
+      "etag": "W/\"1796321352\"",
+      "last_modified": "Thu, 03 Dec 2026 18:09:12 GMT",
+      "snapshot_signature": "0368036f37d3325f9821d120e51703de2d27ad53d3fd9720ab6ae67d7154138a",
+      "first_observed_at": "2026-12-04T00:30:03.292905Z",
+      "last_observed_at": "2026-12-04T00:30:03.292905Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-11-29T06:33:18.787516Z",
-  "snapshot_count": 2
+  "updated_at": "2026-12-04T00:30:03.292905Z",
+  "snapshot_count": 3
 }

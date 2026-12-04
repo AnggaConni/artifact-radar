@@ -82,8 +82,34 @@
       "first_observed_at": "2026-11-29T06:33:23.625379Z",
       "last_observed_at": "2026-11-29T06:33:23.625379Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-04T00:30:08.802087Z",
+      "title": "Preserving the priceless manuscripts of Timbuktu - YouTube",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "s_to_cow\":true,\"web_mix_long_byline_from_data\":true,\"web_modern_badge_shape\":true,\"web_modern_buttons\":true,\"web_modern_collections\":true,\"web_modern_dialogs\":true,\"web_modern_official_card_enable_shorts\":true,\"web_modern_official_card_for_events\":true,\"web_modern_official_card_for_music_artists\":true,\"web_modern_official_card_two_column_for_events\":true,\"we",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 2,
+      "ai_risk_score": null,
+      "origin_region": "Mali, Timbuktu",
+      "source_url": "https://www.youtube.com/watch?v=y38321vMh1A",
+      "final_url": "https://www.youtube.com/watch?v=y38321vMh1A",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "1e0b1178d85003a89dc6290440893ef27a4204529522ecb821555c4727c6ecc1",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "1c6ed38e547282a03b4125e9b5d8df86df87cf7dc2f142bedf47315fbaba80fc",
+      "first_observed_at": "2026-12-04T00:30:08.802087Z",
+      "last_observed_at": "2026-12-04T00:30:08.802087Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-11-29T06:33:23.625379Z",
-  "snapshot_count": 3
+  "updated_at": "2026-12-04T00:30:08.802087Z",
+  "snapshot_count": 4
 }

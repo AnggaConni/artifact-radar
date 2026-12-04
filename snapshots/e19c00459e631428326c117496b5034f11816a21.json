@@ -82,8 +82,34 @@
       "first_observed_at": "2026-11-29T06:33:26.411388Z",
       "last_observed_at": "2026-11-29T06:33:26.411388Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-04T00:30:11.112231Z",
+      "title": "The Dark World of Looted Cambodian Art - Inside the Global Antiquities Trade",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "s_to_cow\":true,\"web_mix_long_byline_from_data\":true,\"web_modern_badge_shape\":true,\"web_modern_buttons\":true,\"web_modern_collections\":true,\"web_modern_dialogs\":true,\"web_modern_official_card_enable_shorts\":true,\"web_modern_official_card_for_events\":true,\"web_modern_official_card_for_music_artists\":true,\"web_modern_official_card_two_column_for_events\":true,\"we",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 9,
+      "ai_risk_score": null,
+      "origin_region": "Southeast Asia (Cambodia)",
+      "source_url": "https://www.youtube.com/watch?v=XzE6Q_0gVlU",
+      "final_url": "https://www.youtube.com/watch?v=XzE6Q_0gVlU",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "94148a75ae7134db85abb675dff458f5cb7a257f81f3ea97dcc25cb1f068dd6c",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "ede916b48c40d2ad595bd587c9529cfd45dac92f7697ff0e9aada3ca3ef97fdb",
+      "first_observed_at": "2026-12-04T00:30:11.112231Z",
+      "last_observed_at": "2026-12-04T00:30:11.112231Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-11-29T06:33:26.411388Z",
-  "snapshot_count": 3
+  "updated_at": "2026-12-04T00:30:11.112231Z",
+  "snapshot_count": 4
 }

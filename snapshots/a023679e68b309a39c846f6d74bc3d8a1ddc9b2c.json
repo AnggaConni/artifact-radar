@@ -58,8 +58,36 @@
       "first_observed_at": "2026-11-29T06:33:38.029231Z",
       "last_observed_at": "2026-11-29T06:33:38.029231Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-04T00:30:24.104535Z",
+      "title": "Roman Mosaic Floor Fragment from Borough Hill",
+      "page_title": "Roman Mosaic Floor Fragment from Borough Hill",
+      "page_description": "One of Daventry Museum",
+      "image_urls": [
+        "https://daventrymuseum.org.uk/wp-content/uploads/2025/07/20240327_133026-600x800.jpg"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "\t\t\t   Home  \n  Visit \n \n\t  Opening times  \n\t  Schools & Groups  \n\t  Planning Your Day  \n \n \n  What’s on  \n  Learn \n \n\t  Collection  \n\t  Explore  \n\t  Virtual Tours  \n\t  The Earth Museum  \n\t  Timeline  \n\t  Resources  \n \n \n  News  \n  About us \n \n\t  History  \n\t  Services & Support  \n\t  Mission  \n \n \n \n\t\t\t\t \n\n\t\t\t \n\n\t\t \n\n\t \n\n \n\n\t\t\t\t\t\t\t\t\t\t \n\t\t\t\t\t\t \n\t\t\t\t\t\t\t \n\t\t\t\t\t\t\t",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Borough Hill, Daventry, UK (Roman Britain)",
+      "source_url": "https://www.daventrymuseum.org.uk/roman-mosaic-floor-fragment-from-borough-hill/",
+      "final_url": "https://daventrymuseum.org.uk/roman-mosaic-floor-fragment-from-borough-hill",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "d9fb3c04d0eee9afb032f577cde8e6ecff6d8f8e5da31f54c2bb2afc28546966",
+      "etag": "",
+      "last_modified": "Fri, 04 Dec 2026 00:30:25 GMT",
+      "snapshot_signature": "61659f054cbbde18e73c413c5fbb8a7738f8eb7f63c0033d4186b4eea3f89ec8",
+      "first_observed_at": "2026-12-04T00:30:24.104535Z",
+      "last_observed_at": "2026-12-04T00:30:24.104535Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-11-29T06:33:38.029231Z",
-  "snapshot_count": 2
+  "updated_at": "2026-12-04T00:30:24.104535Z",
+  "snapshot_count": 3
 }

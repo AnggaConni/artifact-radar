@@ -186,8 +186,34 @@
       "first_observed_at": "2026-11-19T06:43:55.932869Z",
       "last_observed_at": "2026-11-29T06:33:18.814959Z",
       "observations_seen": 3
+    },
+    {
+      "observed_at": "2026-12-04T00:30:03.340052Z",
+      "title": "Certificate of Authenticity",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": true,
+      "risk_score": 0,
+      "ai_risk_score": null,
+      "origin_region": "Unknown",
+      "source_url": "https://www.vipfanauctions.com/authenticity",
+      "final_url": "https://vipfanauctions.com/authenticity",
+      "source_status": "REMOVED",
+      "http_status": 404,
+      "content_hash": "",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "cc2050bf145b4ff967e6d02db017f567d79996cb62cfd8e32812782bc158a8ee",
+      "first_observed_at": "2026-12-04T00:30:03.340052Z",
+      "last_observed_at": "2026-12-04T00:30:03.340052Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-11-29T06:33:18.814959Z",
-  "snapshot_count": 7
+  "updated_at": "2026-12-04T00:30:03.340052Z",
+  "snapshot_count": 8
 }

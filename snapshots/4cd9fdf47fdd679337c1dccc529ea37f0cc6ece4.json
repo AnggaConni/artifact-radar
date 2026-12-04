@@ -88,8 +88,36 @@
       "first_observed_at": "2026-11-29T06:33:25.960105Z",
       "last_observed_at": "2026-11-29T06:33:25.960105Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-04T00:30:10.675738Z",
+      "title": "Pristine pottery dating back over 10,000 years found in Lake Biwa",
+      "page_title": "News on Japan, Business News, Opinion, Sports, Entertainment and More",
+      "page_description": "Latest news on Japan: business, politics, commentary, sports, culture, life and more",
+      "image_urls": [
+        "https://www.japantimes.co.jp/theme_japantimes/images/no-image.png"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": null,
+      "origin_region": "Japan",
+      "source_url": "https://www.japantimes.co.jp/news/2025/12/06/japan/science-health/pristine-pottery-lake-biwa",
+      "final_url": "https://www.japantimes.co.jp/",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "95711c7ba27aab3c43a2170a908f132d215d2599851af23a703a2fabe42c23b2",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "1bcc98ccb34b4a8e3f750ec4ab4a85dbc2f29fc3f291d9b25bc5c019129b4bf1",
+      "first_observed_at": "2026-12-04T00:30:10.675738Z",
+      "last_observed_at": "2026-12-04T00:30:10.675738Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-11-29T06:33:25.960105Z",
-  "snapshot_count": 3
+  "updated_at": "2026-12-04T00:30:10.675738Z",
+  "snapshot_count": 4
 }
