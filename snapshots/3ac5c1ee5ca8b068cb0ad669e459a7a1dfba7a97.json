@@ -65,8 +65,43 @@
       "first_observed_at": "2026-12-04T00:30:26.152626Z",
       "last_observed_at": "2026-12-04T00:30:26.152626Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-08T10:24:39.953855Z",
+      "title": "A VILLANOVAN BRONZE HELMET, CIRCA 800-700 B.C.",
+      "page_title": "Christie's Auction Calendar: Upcoming Auctions & Events",
+      "page_description": "Explore upcoming auctions and events at Christie’s. Browse a global calendar of fine art, luxury collectibles, and jewellery available live and online.",
+      "image_urls": [
+        "/img/SaleImages/NYR-24506-12082026-1.jpg",
+        "/img/SaleImages/CKS-24569-12082026-1.jpg",
+        "/img/SaleImages/PAR-24619-12092026-1.jpg",
+        "/img/SaleImages/CKS-24570-12092026-1.jpg",
+        "/img/SaleImages/NYR-25349-12092026-1.jpg",
+        "/img/SaleImages/CKS-24638-12092026-1.jpg",
+        "/img/SaleImages/PAR-25075-12102026-1.jpg",
+        "/img/SaleImages/CKS-24547-12102026-1.jpg"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "Online Auction   24507  1–9 DEC 2026    Jewels Online Featuring Modern Icons: Jewels & Watches from an Important Family Collection             New York           Viewing times                 Browse                   Live Auction   25349  9 DEC 2026    Anthology of Design: Masterworks from a French-American Collection             New York           Viewing t",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Villanovan (Italy)",
+      "source_url": "https://www.christies.com/lot/lot-4740030",
+      "final_url": "https://www.christies.com/en/calendar",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "bd08786391b11be255d02327ad4c5b2cd48f4b28977d6dbd1de60164002201bf",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "468d6927a7c68b1e7d2820ef6e250c25d53b0ee25ffe11980a713aa0449ec7a7",
+      "first_observed_at": "2026-12-08T10:24:39.953855Z",
+      "last_observed_at": "2026-12-08T10:24:39.953855Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-04T00:30:26.152626Z",
-  "snapshot_count": 2
+  "updated_at": "2026-12-08T10:24:39.953855Z",
+  "snapshot_count": 3
 }

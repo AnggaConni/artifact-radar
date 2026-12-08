@@ -56,8 +56,34 @@
       "first_observed_at": "2026-10-29T05:01:48.478346Z",
       "last_observed_at": "2026-12-04T00:30:09.642204Z",
       "observations_seen": 9
+    },
+    {
+      "observed_at": "2026-12-08T10:24:22.353124Z",
+      "title": "Pottery from Japan's Jomon Period Discovered in Lake Biwa, Perfectly Preserved for 10,000 Years",
+      "page_title": "IDR",
+      "page_description": "IDR, quarterly journal, the brainchild of former captain of the Indian Army, was launched on January 1, 1986 as a logical continuum to Lancer established in 1979, the first Indian publishing house dedicated to put forward the military experience and point of view.",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": null,
+      "origin_region": "Japan",
+      "source_url": "https://www.indiandefencereview.com/news/pottery-from-japans-jomon-period-discovered-in-lake-biwa-perfectly-preserved-for-10000-years",
+      "final_url": "https://indiandefencereview.com/",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "c829874cfeb0146f82d3bfa2c68366dfe43a9ffd09105ca09fab8badb48e7eec",
+      "etag": "",
+      "last_modified": "Tue, 08 Dec 2026 09:49:00 GMT",
+      "snapshot_signature": "c16ae55141d1ba6a84eeea0a3fec9936ac8916168bde6d0e647d1305c498ed3e",
+      "first_observed_at": "2026-12-08T10:24:22.353124Z",
+      "last_observed_at": "2026-12-08T10:24:22.353124Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-04T00:30:09.642204Z",
-  "snapshot_count": 2
+  "updated_at": "2026-12-08T10:24:22.353124Z",
+  "snapshot_count": 3
 }

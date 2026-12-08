@@ -30,8 +30,34 @@
       "first_observed_at": "2026-09-26T14:42:17.883203Z",
       "last_observed_at": "2026-12-04T00:30:07.097406Z",
       "observations_seen": 18
+    },
+    {
+      "observed_at": "2026-12-08T10:24:17.979472Z",
+      "title": "Authentic Antiquities and Ancient Artefacts. Free Worldwide Shipping.",
+      "page_title": "Antiquities | Ancient Artifacts For Sale | Antiquities Auctions | Antiquities Dealers | Antiquities For Sale | Artemission",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "ons    \r\n\r\n   Ancient Glass    \r\n\r\n   Cylinder Seals    \r\n\r\n   Scarabs     \r\n \r\n    \r\n  Feedback  \r\n \r\n     My egyptian collection has been enriched and I'm very satisfied. Thank you Artemission. \r\n \r\n \r\n  News  \r\n Artemission times \r\n \r\n     \r\n          \r\n        \r\n    \r\n     \r\n \r\n                                         \r\n                                  ",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 6,
+      "ai_risk_score": null,
+      "origin_region": "Various (e.g., Egyptian, Viking)",
+      "source_url": "https://www.artemission.com/",
+      "final_url": "https://www.artemission.com/",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "13daade0bd896b7ea7d7ea5f5f6df3ceff6ef14191ddc2638b0483ea04ec4e23",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "bf4e16a3e5607d14d3bf118a236b9e0bcdcbde862ed79e90f2724d0da117b234",
+      "first_observed_at": "2026-12-08T10:24:17.979472Z",
+      "last_observed_at": "2026-12-08T10:24:17.979472Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-04T00:30:07.097406Z",
-  "snapshot_count": 1
+  "updated_at": "2026-12-08T10:24:17.979472Z",
+  "snapshot_count": 2
 }

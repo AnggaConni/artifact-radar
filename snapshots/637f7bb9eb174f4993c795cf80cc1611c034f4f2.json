@@ -32,8 +32,36 @@
       "first_observed_at": "2026-11-10T06:42:24.997938Z",
       "last_observed_at": "2026-12-04T00:30:23.845148Z",
       "observations_seen": 6
+    },
+    {
+      "observed_at": "2026-12-08T10:24:37.478703Z",
+      "title": "Ancient Mosaic Discovered After 90 Years in North Macedonia",
+      "page_title": "Ancient Mosaic Discovered After 90 Years in North Macedonia | Arkeonews",
+      "page_description": "Archaeologists in North Macedonia discover a Late Antique mosaic, confirming records from nearly 90 years ago at the Pelenica archaeological site.",
+      "image_urls": [
+        "https://arkeonews.net/wp-content/uploads/2026/11/Ancient-Mosaic-in-North-Macedonia.jpg"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "\t\t\t\t\t\t \n\t\t\t\t\t\t \n\t\t\t\t\t\t\t \n\t\t\t\t\t\t\t\t \t\t\t\t\t\t\t \n\t\t\t\t\t\t\t Trained Dogs Sniff Out Ancient Human Bones Hidden in American Museum Collections \n\t\t\t\t\t\t \n\t\t\t\t\t \n\t\t\t\t\t\t\t\t\t \n\t\t\t\t\t\t \n\t\t\t\t\t\t\t \n\t\t\t\t\t\t\t\t \t\t\t\t\t\t\t \n\t\t\t\t\t\t\t 3,000-Year-Old Human-Made Oases Paved the Way for the Ancient Silk Road \n\t\t\t\t\t\t \n\t\t\t\t\t \n\t\t\t\t\t\t\t\t\t \n\t\t\t\t\t\t \n\t\t\t\t\t\t\t \n\t\t\t\t\t\t\t\t \t\t\t\t\t\t\t \n\t\t\t\t\t\t\t Bosnia’s Medieva",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Pelenica archaeological site, near Skopje, North Macedonia",
+      "source_url": "https://arkeonews.net/ancient-mosaic-discovered-after-90-years-in-north-macedonia/",
+      "final_url": "https://arkeonews.net/ancient-mosaic-discovered-after-90-years-in-north-macedonia",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "6bb4b4bc10bf3013a3b200f3f880c88148b648af5a78ab875bba26536effab69",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "88867485226b1be6a8e0b6216df3d34027e35e08593889d69b527e015b14821f",
+      "first_observed_at": "2026-12-08T10:24:37.478703Z",
+      "last_observed_at": "2026-12-08T10:24:37.478703Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-04T00:30:23.845148Z",
-  "snapshot_count": 1
+  "updated_at": "2026-12-08T10:24:37.478703Z",
+  "snapshot_count": 2
 }

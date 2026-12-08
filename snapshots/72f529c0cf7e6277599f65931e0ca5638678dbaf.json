@@ -58,8 +58,36 @@
       "first_observed_at": "2026-12-04T00:30:09.611959Z",
       "last_observed_at": "2026-12-04T00:30:09.611959Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-08T10:24:21.298248Z",
+      "title": "Real replica gallery of flame pottery and clay figurines - 縄文ギャラリー「JOMON」",
+      "page_title": "縄文土器・火焔土器・土偶レプリカ販売｜縄文ギャラリー「JOMON」｜新潟市内の土器・土偶ギャラリー",
+      "page_description": "新潟県は火焔土器の故郷です。2021年に縄文の文化が「世界遺産」になり、そんな中で縄文ギャラリー「JOMON」が2019年3月にOPENしました。「より楽しく・より身近に、そしてよりお手頃で･･･」をテーマに、リアルだけど小さくカワイイ商品を取り揃えております。",
+      "image_urls": [
+        "https://jomondoki.jp/wp-content/uploads/2022/09/ogp_jomondoki.jpg"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 1,
+      "ai_risk_score": null,
+      "origin_region": "Japan (replicas)",
+      "source_url": "https://www.jomondoki.jp/",
+      "final_url": "https://jomondoki.jp/",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "d0b4935c8b5cc4c982a4f29d9a5441f07c0930d53f2e7f111584f89fcb83253d",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "a78f4bd95b61e846ae752c0de84749fe98ec89bfcf181a44f9cb4cdb4c1fb93a",
+      "first_observed_at": "2026-12-08T10:24:21.298248Z",
+      "last_observed_at": "2026-12-08T10:24:21.298248Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-04T00:30:09.611959Z",
-  "snapshot_count": 2
+  "updated_at": "2026-12-08T10:24:21.298248Z",
+  "snapshot_count": 3
 }

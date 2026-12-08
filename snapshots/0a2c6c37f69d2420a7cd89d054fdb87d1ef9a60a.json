@@ -80,10 +80,10 @@
       "last_modified": "Fri, 04 Dec 2026 00:08:57 GMT",
       "snapshot_signature": "e871ede7b569ac1e715dcd3f8fb426066487840ce41353961a791db0a63c11c0",
       "first_observed_at": "2026-12-04T00:30:10.939640Z",
-      "last_observed_at": "2026-12-04T00:30:10.939640Z",
-      "observations_seen": 1
+      "last_observed_at": "2026-12-08T10:24:23.567614Z",
+      "observations_seen": 2
     }
   ],
-  "updated_at": "2026-12-04T00:30:10.939640Z",
+  "updated_at": "2026-12-08T10:24:23.567614Z",
   "snapshot_count": 3
 }

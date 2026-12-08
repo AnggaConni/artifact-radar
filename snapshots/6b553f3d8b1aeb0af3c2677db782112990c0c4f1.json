@@ -30,10 +30,10 @@
       "last_modified": "Fri, 23 Oct 2026 20:49:18 GMT",
       "snapshot_signature": "6a34f382a639d9bc1d8380489e55e713bd876a593577366ed9f6fc14ccc7b673",
       "first_observed_at": "2026-10-25T03:59:16.468858Z",
-      "last_observed_at": "2026-12-04T00:30:21.803952Z",
-      "observations_seen": 10
+      "last_observed_at": "2026-12-08T10:24:34.816867Z",
+      "observations_seen": 11
     }
   ],
-  "updated_at": "2026-12-04T00:30:21.803952Z",
+  "updated_at": "2026-12-08T10:24:34.816867Z",
   "snapshot_count": 1
 }
