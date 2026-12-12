@@ -6,41 +6,6 @@
   "fingerprint": "a148945165eeb9400d4e348ec4522e9be2917c25",
   "observations": [
     {
-      "observed_at": "2026-10-20T04:13:09.906533Z",
-      "title": "AN ATTIC RED-FIGURED KYLIX, ATTRIBUTED TO DOURIS AS PAINTER AND TO PYTHON AS POTTER CIRCA 480 B.C.",
-      "page_title": "Christie's Auction Calendar: Upcoming Auctions & Events",
-      "page_description": "Explore upcoming auctions and events at Christie’s. Browse a global calendar of fine art, luxury collectibles, and jewellery available live and online.",
-      "image_urls": [
-        "/img/SaleImages/NYR-25248-10202026-1.jpg",
-        "/img/SaleImages/NYR-24336-10212026-1.jpg",
-        "/img/SaleImages/CKS-24558-10212026-1.jpg",
-        "/img/SaleImages/PAR-25209-10222026-1.jpg",
-        "/img/SaleImages/CKS-24559-10222026-1.jpg",
-        "/img/SaleImages/PAR-24607-10222026-1.jpg",
-        "/img/SaleImages/NYR-25240-10222026-1.jpg",
-        "/img/SaleImages/PAR-24608-10232026-1.jpg"
-      ],
-      "page_price_text": "",
-      "page_price_currency": "",
-      "provenance_excerpt": "      20th/21st Century Art | London      Modern British and Irish Art | London      20th/21st Century Art | Paris      Collections | Global      Asian Art | Hong Kong      Luxury | Global      20th/21st Century Art | New York            Private Sales               Current Exhibitions      Decorative Arts For Your Home | Online               View all        ",
-      "price_usd": 1766000,
-      "provenance_flag": false,
-      "risk_score": 0,
-      "ai_risk_score": 0,
-      "origin_region": "Attica, Greece",
-      "source_url": "https://www.christies.com/lot/lot-6294719",
-      "final_url": "https://www.christies.com/en/calendar",
-      "source_status": "ACTIVE",
-      "http_status": 200,
-      "content_hash": "2d322e949436330ba8c73515f58f64d12464ab074514f7814099bd382bd83028",
-      "etag": "",
-      "last_modified": "",
-      "snapshot_signature": "859d7d32df8493ce57005dd977d1e6c42110ce1d1385d84b5b06093b8d52f496",
-      "first_observed_at": "2026-10-20T04:13:09.906533Z",
-      "last_observed_at": "2026-10-20T04:13:09.906533Z",
-      "observations_seen": 1
-    },
-    {
       "observed_at": "2026-10-25T03:59:13.110573Z",
       "title": "AN ATTIC RED-FIGURED KYLIX, ATTRIBUTED TO DOURIS AS PAINTER AND TO PYTHON AS POTTER CIRCA 480 B.C.",
       "page_title": "Christie's Auction Calendar: Upcoming Auctions & Events",
@@ -409,8 +374,36 @@
       "first_observed_at": "2026-12-08T10:24:30.934699Z",
       "last_observed_at": "2026-12-08T10:24:30.934699Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-12T14:12:05.467028Z",
+      "title": "AN ATTIC RED-FIGURED KYLIX, ATTRIBUTED TO DOURIS AS PAINTER AND TO PYTHON AS POTTER CIRCA 480 B.C.",
+      "page_title": "Christie's Auction Calendar: Upcoming Auctions & Events",
+      "page_description": "Explore upcoming auctions and events at Christie’s. Browse a global calendar of fine art, luxury collectibles, and jewellery available live and online.",
+      "image_urls": [
+        "/img/SaleImages/PAR-24895-12152026-1.jpg"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "c Century              New York        Browse              Happening now       Online Auction   25035  4–15 DEC 2026    Collection Waring Hopkins : Un Américain à Paris (The Online Sale)             Paris           Viewing times                 Browse              Happening now       Online Auction   24535  1–15 DEC 2026    Fine and Rare Wines & Spirits: Fea",
+      "price_usd": 1766000,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Attica, Greece",
+      "source_url": "https://www.christies.com/lot/lot-6294719",
+      "final_url": "https://www.christies.com/en/calendar",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "6e91a210eb755651b4e32a631f5e9925fffe617655d74b56a6fc012867e9937d",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "e17b3d005e2fb60b3e65654d34feb9ba8fc815a3bf684a0171398abe1d731d28",
+      "first_observed_at": "2026-12-12T14:12:05.467028Z",
+      "last_observed_at": "2026-12-12T14:12:05.467028Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-08T10:24:30.934699Z",
+  "updated_at": "2026-12-12T14:12:05.467028Z",
   "snapshot_count": 12
 }

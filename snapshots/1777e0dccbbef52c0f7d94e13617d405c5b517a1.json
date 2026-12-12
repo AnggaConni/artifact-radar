@@ -28,10 +28,10 @@
       "last_modified": "",
       "snapshot_signature": "ac268c5f44f626adbabecaed4f35133b47c4ee70ac5c1103706ba5aeea05ad7e",
       "first_observed_at": "2026-09-26T14:42:26.963038Z",
-      "last_observed_at": "2026-12-08T10:24:26.183775Z",
-      "observations_seen": 19
+      "last_observed_at": "2026-12-12T14:12:00.306769Z",
+      "observations_seen": 20
     }
   ],
-  "updated_at": "2026-12-08T10:24:26.183775Z",
+  "updated_at": "2026-12-12T14:12:00.306769Z",
   "snapshot_count": 1
 }

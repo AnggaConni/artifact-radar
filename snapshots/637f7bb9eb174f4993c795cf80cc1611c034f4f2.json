@@ -60,8 +60,36 @@
       "first_observed_at": "2026-12-08T10:24:37.478703Z",
       "last_observed_at": "2026-12-08T10:24:37.478703Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-12T14:12:12.062209Z",
+      "title": "Ancient Mosaic Discovered After 90 Years in North Macedonia",
+      "page_title": "Ancient Mosaic Discovered After 90 Years in North Macedonia | Arkeonews",
+      "page_description": "Archaeologists in North Macedonia discover a Late Antique mosaic, confirming records from nearly 90 years ago at the Pelenica archaeological site.",
+      "image_urls": [
+        "https://arkeonews.net/wp-content/uploads/2026/11/Ancient-Mosaic-in-North-Macedonia.jpg"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Pelenica archaeological site, near Skopje, North Macedonia",
+      "source_url": "https://arkeonews.net/ancient-mosaic-discovered-after-90-years-in-north-macedonia/",
+      "final_url": "https://arkeonews.net/ancient-mosaic-discovered-after-90-years-in-north-macedonia",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "6177d85fb37bfad770c07449ed9d0d9855c1d789004df543588a8cd4f2c6961c",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "24816ba1d268dfae2ca8e7900518908905a4306798a60c8d8ca2ad3b25ba4f26",
+      "first_observed_at": "2026-12-12T14:12:12.062209Z",
+      "last_observed_at": "2026-12-12T14:12:12.062209Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-08T10:24:37.478703Z",
-  "snapshot_count": 2
+  "updated_at": "2026-12-12T14:12:12.062209Z",
+  "snapshot_count": 3
 }

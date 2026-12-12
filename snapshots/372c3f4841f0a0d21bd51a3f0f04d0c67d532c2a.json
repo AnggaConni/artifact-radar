@@ -144,8 +144,36 @@
       "first_observed_at": "2026-11-06T05:52:22.073211Z",
       "last_observed_at": "2026-12-08T10:24:24.071369Z",
       "observations_seen": 8
+    },
+    {
+      "observed_at": "2026-12-12T14:11:57.982644Z",
+      "title": "Khmer Bronze Figure of Prajnaparamita with Eleven Faces",
+      "page_title": "Distressed Vintage Handmade Turkish Rug Over-Dyed in Yellow Color For Sale at 1stDibs",
+      "page_description": "For Sale on 1stDibs - A vintage over-dyed handmade Turkish rug. Finely hand knotted, low wool pile on cotton foundation. Deep washed. Sturdy and can be used on a high traffic",
+      "image_urls": [
+        "https://a.1stdibscdn.com/distressed-vintage-handmade-turkish-rug-over-dyed-in-yellow-color-for-sale/1121189/f_229864421616180495669/22986442_master.jpg?width=768"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "s of Desire Podcast  Celebrate 25 Years of 1stDibs  2025 Luxury E-Commerce Report      Editor's Picks  The Holiday Gift Collection  Holiday Tastemaker Edit  Iconic Jewelry Brands  The Art of Entertaining  Alpine Style  The Under $1,000 Edit                        \n    \n     \n         \n                       Home    Furniture    Rugs and Carpets    Turkish Ru",
+      "price_usd": 85000,
+      "provenance_flag": false,
+      "risk_score": 7,
+      "ai_risk_score": null,
+      "origin_region": "Southeast Asia (Cambodia)",
+      "source_url": "https://www.1stdibs.com/furniture/asian-art-furniture/sculptures/cambodian-sculptures/khmer-bronze-figure-prajnaparamita-eleven-faces/id-f_22986442",
+      "final_url": "https://www.1stdibs.com/furniture/rugs-carpets/turkish-rugs/distressed-vintage-handmade-turkish-rug-over-dyed-yellow-color/id-f_22986442",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "3eb28c80f0005b54f88d31af9b2d29c1aca1773ed95dae365dd25a073f480ce5",
+      "etag": "",
+      "last_modified": "Thu, 10 Dec 2026 13:48:42 GMT",
+      "snapshot_signature": "4543033f15336d1f94c499a1f47aaf54f56fa6aacfe92260bd003d05a8911b07",
+      "first_observed_at": "2026-12-12T14:11:57.982644Z",
+      "last_observed_at": "2026-12-12T14:11:57.982644Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-08T10:24:24.071369Z",
-  "snapshot_count": 5
+  "updated_at": "2026-12-12T14:11:57.982644Z",
+  "snapshot_count": 6
 }

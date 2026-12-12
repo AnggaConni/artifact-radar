@@ -200,8 +200,36 @@
       "first_observed_at": "2026-11-29T06:33:28.878256Z",
       "last_observed_at": "2026-12-08T10:24:26.310129Z",
       "observations_seen": 3
+    },
+    {
+      "observed_at": "2026-12-12T14:12:00.578068Z",
+      "title": "Artefact, Majapahit Terracotta Expressive Head, Java, 1300 AD.",
+      "page_title": "Bulb Pendant Light by Ingo Maurer For Sale at 1stDibs | ingo maurer lamp, light bulb shaped pendant light, ingo maurer bulb lamp",
+      "page_description": "For Sale on 1stDibs - Bulb-shaped pendant with opal glass shade and painted glass shade holder. Designed in 1966 by Ingo Maurer. Manufactured for M Design. The overall drop",
+      "image_urls": [
+        "https://a.1stdibscdn.com/archivesE/upload/1121189/f_56729931476681446299/5672993_master.jpg?width=768"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "CHF",
+      "provenance_excerpt": "s of Desire Podcast  Celebrate 25 Years of 1stDibs  2025 Luxury E-Commerce Report      Editor's Picks  The Holiday Gift Collection  Holiday Tastemaker Edit  Iconic Jewelry Brands  The Art of Entertaining  Alpine Style  The Under $1,000 Edit                        \n    \n     \n         \n                            Items Similar to  Bulb Pendant Light by Ingo M",
+      "price_usd": 6314,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Indonesia, Java",
+      "source_url": "https://www.1stdibs.com/furniture/asian-art-furniture/majapahit-terracotta/artefact-majapahit-terracotta-expressive-head-java-1300-ad/id-f_13500352/",
+      "final_url": "https://www.1stdibs.com/furniture/lighting/chandeliers-pendant-lights/bulb-pendant-light-ingo-maurer/id-f_5672993",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "7e721a82749659deef2b97674abf781ef0e98dbea5380ca3499a651dd2be232a",
+      "etag": "",
+      "last_modified": "Thu, 10 Dec 2026 13:48:42 GMT",
+      "snapshot_signature": "a028ec0dae25f84fd2619ad2ae7325f8d746f39317704dd90009b6e5e535696c",
+      "first_observed_at": "2026-12-12T14:12:00.578068Z",
+      "last_observed_at": "2026-12-12T14:12:00.578068Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-08T10:24:26.310129Z",
-  "snapshot_count": 7
+  "updated_at": "2026-12-12T14:12:00.578068Z",
+  "snapshot_count": 8
 }

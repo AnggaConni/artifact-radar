@@ -56,8 +56,34 @@
       "first_observed_at": "2026-12-08T10:24:17.979472Z",
       "last_observed_at": "2026-12-08T10:24:17.979472Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-12T14:11:52.622491Z",
+      "title": "Authentic Antiquities and Ancient Artefacts. Free Worldwide Shipping.",
+      "page_title": "Antiquities | Ancient Artifacts For Sale | Antiquities Auctions | Antiquities Dealers | Antiquities For Sale | Artemission",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 6,
+      "ai_risk_score": null,
+      "origin_region": "Various (e.g., Egyptian, Viking)",
+      "source_url": "https://www.artemission.com/",
+      "final_url": "https://www.artemission.com/",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "7c16fc7cbce97be592540bc9fb5b1ca7b553c77edaf2bb6a4e1aa691eb8d37cf",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "df7365ccd28b78ca74210dbb979d8030de3e9de71ce4a00050aa810feea96cf4",
+      "first_observed_at": "2026-12-12T14:11:52.622491Z",
+      "last_observed_at": "2026-12-12T14:11:52.622491Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-08T10:24:17.979472Z",
-  "snapshot_count": 2
+  "updated_at": "2026-12-12T14:11:52.622491Z",
+  "snapshot_count": 3
 }

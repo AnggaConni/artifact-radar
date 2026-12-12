@@ -142,10 +142,10 @@
       "last_modified": "",
       "snapshot_signature": "f21b46eb2befe35b72af2af574f7d1463264bd9c816bea728ae39daac1fa652c",
       "first_observed_at": "2026-11-10T06:42:20.696042Z",
-      "last_observed_at": "2026-12-08T10:24:31.958762Z",
-      "observations_seen": 7
+      "last_observed_at": "2026-12-12T14:12:06.402317Z",
+      "observations_seen": 8
     }
   ],
-  "updated_at": "2026-12-08T10:24:31.958762Z",
+  "updated_at": "2026-12-12T14:12:06.402317Z",
   "snapshot_count": 5
 }

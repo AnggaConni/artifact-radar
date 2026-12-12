@@ -30,8 +30,34 @@
       "first_observed_at": "2026-11-15T05:41:05.446329Z",
       "last_observed_at": "2026-12-08T10:24:38.539910Z",
       "observations_seen": 6
+    },
+    {
+      "observed_at": "2026-12-12T14:12:13.154385Z",
+      "title": "Own a piece of Pompeii – rare Roman artefact from Italian city destroyed by volcano to be sold at auction",
+      "page_title": "Hansons Auctioneers",
+      "page_description": "Hansons Auctioneers | UK's leading Auction House offering specialist auctions at our 11 salerooms across the UK",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "ices \n\t\t\t\t\t \n\t\t \n\t\t \n\t\t\t \n\t\t\t Buying & Selling \n\t\t\t\t \n\t\t\t \n\t\t\t How to Buy \n\t\t\t\t\t \n\t\t\t \n\t\t\t How to Sell \n\t\t\t\t\t \n\t\t\t \n\t\t\t Collection, Postage & Shipping \n\t\t\t\t\t \n\t\t\t \n\t\t\t Terms of Service \n\t\t\t\t\t \n\t\t\t \n\t\t\t Terms & Conditions \n\t\t\t\t\t \n\t\t \n\t\t \n\t\t\t \n\t\t\t Departments \n\t\t\t\t\t \n\t\t\t \n\t\t\t News \n\t\t\t\t \n\t\t\t \n\t\t\t Latest News \n\t\t\t\t\t \n\t\t\t \n\t\t\t Charles Hanson's Column \n\t\t\t\t\t \n\t\t ",
+      "price_usd": 2250,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Italy",
+      "source_url": "https://www.hansonsauctioneers.co.uk/news/own-a-piece-of-pompeii-rare-roman-artefact-from-italian-city-destroyed-by-volcano-to-be-sold-at-auction/",
+      "final_url": "https://hansonsauctioneers.co.uk/news/own-a-piece-of-pompeii-rare-roman-artefact-from-italian-city-destroyed-by-volcano-to-be-sold-at-auction",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "cf54fa484f90b3d2e0fd3e47fcd188c56c0870a9f6078cd6f2b9ea9d8c8d931e",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "a22231ec9eabcf7855aecce70a502422d4631f3a0806a170f1cbb286694512e1",
+      "first_observed_at": "2026-12-12T14:12:13.154385Z",
+      "last_observed_at": "2026-12-12T14:12:13.154385Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-08T10:24:38.539910Z",
-  "snapshot_count": 1
+  "updated_at": "2026-12-12T14:12:13.154385Z",
+  "snapshot_count": 2
 }

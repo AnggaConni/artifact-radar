@@ -6,41 +6,6 @@
   "fingerprint": "8cd1bb91a323d29354d03c4f0c56868b4fa96017",
   "observations": [
     {
-      "observed_at": "2026-10-20T04:13:10.019629Z",
-      "title": "A LACONIAN POTTERY KYLIX, ATTRIBUTED TO THE BOREAD PAINTER - GROUP B, CIRCA 570 B.C.",
-      "page_title": "Christie's Auction Calendar: Upcoming Auctions & Events",
-      "page_description": "Explore upcoming auctions and events at Christie’s. Browse a global calendar of fine art, luxury collectibles, and jewellery available live and online.",
-      "image_urls": [
-        "/img/SaleImages/NYR-25248-10202026-1.jpg",
-        "/img/SaleImages/NYR-24336-10212026-1.jpg",
-        "/img/SaleImages/CKS-24558-10212026-1.jpg",
-        "/img/SaleImages/PAR-25209-10222026-1.jpg",
-        "/img/SaleImages/CKS-24559-10222026-1.jpg",
-        "/img/SaleImages/PAR-24607-10222026-1.jpg",
-        "/img/SaleImages/NYR-25240-10222026-1.jpg",
-        "/img/SaleImages/PAR-24608-10232026-1.jpg"
-      ],
-      "page_price_text": "",
-      "page_price_currency": "",
-      "provenance_excerpt": "      20th/21st Century Art | London      Modern British and Irish Art | London      20th/21st Century Art | Paris      Collections | Global      Asian Art | Hong Kong      Luxury | Global      20th/21st Century Art | New York            Private Sales               Current Exhibitions      Decorative Arts For Your Home | Online               View all        ",
-      "price_usd": 0,
-      "provenance_flag": false,
-      "risk_score": 0,
-      "ai_risk_score": 0,
-      "origin_region": "Laconia (Sparta), Greece",
-      "source_url": "https://www.christies.com/lot/lot-6294720",
-      "final_url": "https://www.christies.com/en/calendar",
-      "source_status": "ACTIVE",
-      "http_status": 200,
-      "content_hash": "2d322e949436330ba8c73515f58f64d12464ab074514f7814099bd382bd83028",
-      "etag": "",
-      "last_modified": "",
-      "snapshot_signature": "e7071397ecb19a83bfb364734794aa63464ead94858e1c6efa18bb00f9f880a1",
-      "first_observed_at": "2026-10-20T04:13:10.019629Z",
-      "last_observed_at": "2026-10-20T04:13:10.019629Z",
-      "observations_seen": 1
-    },
-    {
       "observed_at": "2026-10-25T03:59:13.253311Z",
       "title": "A LACONIAN POTTERY KYLIX, ATTRIBUTED TO THE BOREAD PAINTER - GROUP B, CIRCA 570 B.C.",
       "page_title": "Christie's Auction Calendar: Upcoming Auctions & Events",
@@ -409,8 +374,36 @@
       "first_observed_at": "2026-12-08T10:24:31.164245Z",
       "last_observed_at": "2026-12-08T10:24:31.164245Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-12T14:12:05.694985Z",
+      "title": "A LACONIAN POTTERY KYLIX, ATTRIBUTED TO THE BOREAD PAINTER - GROUP B, CIRCA 570 B.C.",
+      "page_title": "Christie's Auction Calendar: Upcoming Auctions & Events",
+      "page_description": "Explore upcoming auctions and events at Christie’s. Browse a global calendar of fine art, luxury collectibles, and jewellery available live and online.",
+      "image_urls": [
+        "/img/SaleImages/PAR-24895-12152026-1.jpg"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "c Century              New York        Browse              Happening now       Online Auction   25035  4–15 DEC 2026    Collection Waring Hopkins : Un Américain à Paris (The Online Sale)             Paris           Viewing times                 Browse              Happening now       Online Auction   24535  1–15 DEC 2026    Fine and Rare Wines & Spirits: Fea",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Laconia (Sparta), Greece",
+      "source_url": "https://www.christies.com/lot/lot-6294720",
+      "final_url": "https://www.christies.com/en/calendar",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "6e91a210eb755651b4e32a631f5e9925fffe617655d74b56a6fc012867e9937d",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "316d5d4b15a7c3be32fda796369024e1f7908687ee3489f8b2d93ef35bce15ea",
+      "first_observed_at": "2026-12-12T14:12:05.694985Z",
+      "last_observed_at": "2026-12-12T14:12:05.694985Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-08T10:24:31.164245Z",
+  "updated_at": "2026-12-12T14:12:05.694985Z",
   "snapshot_count": 12
 }

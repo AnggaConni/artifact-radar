@@ -124,8 +124,39 @@
       "first_observed_at": "2026-12-08T10:24:32.783009Z",
       "last_observed_at": "2026-12-08T10:24:32.783009Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-12T14:12:07.157274Z",
+      "title": "Collecting African Tribal Art : Ten top items sold in 2022",
+      "page_title": "Collecting African Tribal Art : Ten top items sold in 2022",
+      "page_description": "It is in the roundness of the shapes and the austere tension of their curves that the artist has gifted Songye statuary with one of its most powerful interpretations.",
+      "image_urls": [
+        "https://i0.wp.com/sm76626.wordpress.com/wp-content/uploads/2023/10/songye-2022_10.jpg?fit=844%2C1200&ssl=1",
+        "https://i0.wp.com/sm76626.wordpress.com/wp-content/uploads/2023/10/songye-2022_10.jpg?fit=844%2C1200&ssl=1&w=1200",
+        "https:\\/\\/secure.gravatar.com\\/avatar\\/dff092824444400a657a6ebe714b746b6c28cef91cbff8bf9c67030f3fa06a21?s=512&d=identicon&r=g",
+        "https:\\/\\/sm76626.wordpress.com\\/wp-content\\/uploads\\/2023\\/10\\/songye-2022_10.jpg"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": " \n\t Phemba \n\t Philip Ravenhill \n\t Picasso \n\t Pokot \n\t Politics \n\t Poverty \n\t Poverty \n\t Prejudice \n\t Progressive Tax \n\t Provenance \n\t Provenance Report \n\t Punu \n\t Pwoom Itok \n\t Quality \n\t Racism \n\t Rebozos \n\t Recession \n\t Red Cross \n\t Reincarnation \n\t Reliquary \n\t Renoir \n\t repatriation \n\t Robert Farris Thompson \n\t Rowland Abiodun \n\t Roy Sieber \n\t Salampasu ",
+      "price_usd": 4536000,
+      "provenance_flag": true,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Gabon",
+      "source_url": "https://sm76626.wordpress.com/2023/10/07/collecting-african-tribal-art-ten-top-items-sold-in-2022/",
+      "final_url": "https://sm76626.wordpress.com/2023/10/07/collecting-african-tribal-art-ten-top-items-sold-in-2022",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "281b2dda69466d1da57fd74b5d7dd8474570c3be2240a692554c7290e66854a7",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "c5e6a90bbdb4c03dfc026f12b6fb41ad33cca9b289c312dd39698ce58d046516",
+      "first_observed_at": "2026-12-12T14:12:07.157274Z",
+      "last_observed_at": "2026-12-12T14:12:07.157274Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-08T10:24:32.783009Z",
-  "snapshot_count": 4
+  "updated_at": "2026-12-12T14:12:07.157274Z",
+  "snapshot_count": 5
 }

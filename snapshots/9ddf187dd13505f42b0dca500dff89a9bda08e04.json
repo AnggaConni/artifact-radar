@@ -254,8 +254,36 @@
       "first_observed_at": "2026-12-08T10:24:15.670035Z",
       "last_observed_at": "2026-12-08T10:24:15.670035Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-12T14:11:50.015696Z",
+      "title": "Police investigating religious statues theft in Nadi - FBC News",
+      "page_title": "Police investigating religious statues theft in Nadi",
+      "page_description": "",
+      "image_urls": [
+        "https://www.fbcnews.com.fj/wp-content/uploads/2024/01/police-3.jpg"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 9,
+      "ai_risk_score": null,
+      "origin_region": "Fiji",
+      "source_url": "https://www.fbcnews.com.fj/news/police-investigating-religious-statues-theft-in-nadi",
+      "final_url": "https://www.fbcnews.com.fj/news/police-investigating-religious-statues-theft-in-nadi",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "2738d87874dadfba14df2ac1711f6594a36e36fc8a8fc313c3eaca50ac575d9b",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "81b52bbddb757158ba0a27399ce12adb13e7971a41669f8903b575a8e0467bf4",
+      "first_observed_at": "2026-12-12T14:11:50.015696Z",
+      "last_observed_at": "2026-12-12T14:11:50.015696Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-08T10:24:15.670035Z",
-  "snapshot_count": 9
+  "updated_at": "2026-12-12T14:11:50.015696Z",
+  "snapshot_count": 10
 }
