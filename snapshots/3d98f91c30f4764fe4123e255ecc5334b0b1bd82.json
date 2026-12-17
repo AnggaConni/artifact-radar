@@ -60,8 +60,36 @@
       "first_observed_at": "2026-12-12T14:11:55.748964Z",
       "last_observed_at": "2026-12-12T14:11:55.748964Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-17T05:12:50.991686Z",
+      "title": "THREE JOMON VESSELS, THE FIRST AND SECOND, LATE JOMON PERIOD (3200-2400 BC); THE THIRD, FINAL JOMON PERIOD (500-300 BC)",
+      "page_title": "HUANG YONGYU (B. 1924)",
+      "page_description": "HUANG YONGYU (B. 1924) Narcissus Scroll, mounted and framed, ink and colour on paper 60.5 x 60 cm. (23 ⅞ x 23 ⅝ in.) Entitled, inscribed and signed, with two seal of the artist Dated summer, bingzi year (1996)",
+      "image_urls": [
+        "https://www.christies.com/img/LotImages/2018/HGK/2018_HGK_16074_1616_000(huang_yongyu_narcissus102304).jpg?mode=max"
+      ],
+      "page_price_text": "320000.00",
+      "page_price_currency": "HKD",
+      "provenance_excerpt": "ld in the condition they are in at the time of sale.  \r\nWe have sought to record changes in the condition of this piece acquired after its initial manufacture. -There is a minor tear in the upper edge of the painting; -otherwise it is in overall excellent condition.\r\n                 \r\n                 '+document.title+'  '});\"\r\n                            t",
+      "price_usd": 0,
+      "provenance_flag": true,
+      "risk_score": 2,
+      "ai_risk_score": null,
+      "origin_region": "Japan",
+      "source_url": "https://www.christies.com/lot/lot-6140591",
+      "final_url": "https://onlineonly.christies.com/s/exquisite-eye-chinese-paintings-online/huang-yongyu-b-1924-1616/56406",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "f783a87f97769468cb411111455f8cb1e18f3229d63b56e890248743e6637d50",
+      "etag": "",
+      "last_modified": "Thu, 17 Dec 2026 05:12:51 GMT",
+      "snapshot_signature": "01245e3aee6716b2b876244627580b9f6d603f50f4787b1b2174d52145d30a71",
+      "first_observed_at": "2026-12-17T05:12:50.991686Z",
+      "last_observed_at": "2026-12-17T05:12:50.991686Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-12T14:11:55.748964Z",
-  "snapshot_count": 2
+  "updated_at": "2026-12-17T05:12:50.991686Z",
+  "snapshot_count": 3
 }

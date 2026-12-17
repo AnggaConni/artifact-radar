@@ -160,8 +160,34 @@
       "first_observed_at": "2026-12-12T14:11:48.137821Z",
       "last_observed_at": "2026-12-12T14:11:48.137821Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-17T05:12:44.647830Z",
+      "title": "The Certificate of Authenticity and Prehistoric Artifact Collecting",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": null,
+      "origin_region": "Unknown",
+      "source_url": "https://www.arrowheads.com/index.php/forums/collecting-artifacts/300-the-certificate-of-authenticity-and-prehistoric-artifact-collecting",
+      "final_url": "https://www.arrowheads.com/index.php/forums/collecting-artifacts/300-the-certificate-of-authenticity-and-prehistoric-artifact-collecting",
+      "source_status": "REMOVED",
+      "http_status": 404,
+      "content_hash": "",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "5a6959744479e9c83f94f3d8ceab7c89e6d6fcda8d3fa744362e8f0c8d308b7a",
+      "first_observed_at": "2026-12-17T05:12:44.647830Z",
+      "last_observed_at": "2026-12-17T05:12:44.647830Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-12T14:11:48.137821Z",
-  "snapshot_count": 6
+  "updated_at": "2026-12-17T05:12:44.647830Z",
+  "snapshot_count": 7
 }

@@ -30,8 +30,34 @@
       "first_observed_at": "2026-10-16T03:54:36.587266Z",
       "last_observed_at": "2026-12-12T14:12:05.274381Z",
       "observations_seen": 14
+    },
+    {
+      "observed_at": "2026-12-17T05:12:58.577210Z",
+      "title": "Will this wine cup set a new auction record for a Greek vase?",
+      "page_title": "Latest stories | Christie’s",
+      "page_description": "Discover the news, views and stories behind the art. Stay up to date.",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": " behind the art   Stories                 Filters                              20th & 21st Century Art  |  Collectors & Collections    In a modernist light: the birth of modern photography in America   An important private collection traces the birth of photographic modernism through the work of Stieglitz, Strand and Weston                  Classics  |  Arti",
+      "price_usd": 1200000,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Attica, Greece",
+      "source_url": "https://www.christies.com/features/Will-this-wine-cup-set-a-new-auction-record-for-a-Greek-vase-10901-1.aspx",
+      "final_url": "https://www.christies.com/en/stories/archive",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "e5aacfd837a62fbe345bbf130f7b18b72c4cb3b6503458ccd8104c453b3d824a",
+      "etag": "W/\"9640775395D3DE6336B92AFC4CA7F7CC\"",
+      "last_modified": "",
+      "snapshot_signature": "be9fb3972842797cbde196cce3cef179da063793062df6146ac43951843f9183",
+      "first_observed_at": "2026-12-17T05:12:58.577210Z",
+      "last_observed_at": "2026-12-17T05:12:58.577210Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-12T14:12:05.274381Z",
-  "snapshot_count": 1
+  "updated_at": "2026-12-17T05:12:58.577210Z",
+  "snapshot_count": 2
 }

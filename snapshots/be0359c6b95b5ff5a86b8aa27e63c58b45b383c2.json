@@ -91,8 +91,37 @@
       "first_observed_at": "2026-11-24T09:09:41.724628Z",
       "last_observed_at": "2026-12-12T14:12:10.107343Z",
       "observations_seen": 5
+    },
+    {
+      "observed_at": "2026-12-17T05:13:03.031239Z",
+      "title": "Stunning Greek Corinthian Hoplite Bronze Helmet",
+      "page_title": "STUNNING GREEK CORINTHIAN HOPLITE BRONZE HELMET - XRF TESTED",
+      "page_description": "Ca. 500 - 450 BC. A fantastic Greek Corinthian hoplite bronze helmet, likely cast and then hammered into shape, belongs to a type known as Corinthian, characterised by almond-shaped eye holes, large cheek-pieces, and a wide nose-guard. This type also features holes for rivets, or metal fasteners, intended to secure liners. The helmet is in perfect, not restored condition with smooth green patina. One of the best preserved specimens on the market for the last several years! For similar see: Cleveland Museum of Art, n. 1926.54; Christie's, Live Auction 19992, Antiquities, Lot. 41. Size: 260mm x 180mm; Weight: 1.2kg. Provenance: Private UK collection; previously in an English private collection since 2016; Ex. Marcus Prill collection, 2012; Ex. Wolfram Schmidt collection, 1970s. Copies of original invoices are available. This item has been cleared against the Art Loss Register database and comes with a confirmation letter. This piece comes with a full metallurgical laboratory report from the independent Belgian laboratory Hebolabo. This piece is accompanied by a historical report from Alessandro Neri, an international Cultural Heritage expert based in Florence, Italy.",
+      "image_urls": [
+        "https://images5-cdn.auctionmobility.com/is3/auctionmobility-static5/nTMZ-5-ANGDP/5-1LZNOV/110-1.jpg?width=880&height=880&resizeinbox=1&backgroundcolor=EEEEEE",
+        "https:\\/\\/images5-cdn.auctionmobility.com\\/is3\\/auctionmobility-static5\\/nTMZ-5-ANGDP\\/5-1LZNOV\\/110-1.jpg"
+      ],
+      "page_price_text": "Price",
+      "page_price_currency": "GBP",
+      "provenance_excerpt": "                                                                     ANCIENT TREASURES: FINE JEWELLERY & BEADS - PRINCE COLLECTION                                    \t\t\t\t\t\t\t\t \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t \n\t\t\t\t\t\t\t\t\t\t\t\t\t \n\t\t\t\t\t\t\t\t \n                                                                            {{ \"Past Auctions\" | translate }}                                 ",
+      "price_usd": 72000,
+      "provenance_flag": false,
+      "risk_score": 2,
+      "ai_risk_score": 0,
+      "origin_region": "Ancient Greece",
+      "source_url": "https://auction.apolloauctions.com/lots/view/5-1LZNOV/stunning-greek-corinthian-hoplite-bronze-helmet-xrf-tested",
+      "final_url": "https://auction.apolloauctions.com/lots/view/5-1LZNOV/stunning-greek-corinthian-hoplite-bronze-helmet-xrf-tested",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "73d884a0345fe17cb65a4de415343c44cc4f9394c01d2814a6959c20ffb6f397",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "25c7eb975c23a1cc72c2045c875b557e6e1a96c42eeda03ec37b181c3d954b7d",
+      "first_observed_at": "2026-12-17T05:13:03.031239Z",
+      "last_observed_at": "2026-12-17T05:13:03.031239Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-12T14:12:10.107343Z",
-  "snapshot_count": 3
+  "updated_at": "2026-12-17T05:13:03.031239Z",
+  "snapshot_count": 4
 }
