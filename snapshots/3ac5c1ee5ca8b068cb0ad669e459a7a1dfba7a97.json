@@ -154,8 +154,34 @@
       "first_observed_at": "2026-12-17T05:13:06.676059Z",
       "last_observed_at": "2026-12-17T05:13:06.676059Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-22T06:01:32.641389Z",
+      "title": "A VILLANOVAN BRONZE HELMET, CIRCA 800-700 B.C.",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Villanovan (Italy)",
+      "source_url": "https://www.christies.com/lot/lot-4740030",
+      "final_url": "https://www.christies.com/en/lot/lot-4740030",
+      "source_status": "REMOVED",
+      "http_status": 404,
+      "content_hash": "",
+      "etag": "\"173goq8xir3zwi\"",
+      "last_modified": "",
+      "snapshot_signature": "a00ffb6e016d18e0e69e2ac10b84d9e3d04c8200f8cad0bf0b01fcb2fa8cf6c7",
+      "first_observed_at": "2026-12-22T06:01:32.641389Z",
+      "last_observed_at": "2026-12-22T06:01:32.641389Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-17T05:13:06.676059Z",
-  "snapshot_count": 5
+  "updated_at": "2026-12-22T06:01:32.641389Z",
+  "snapshot_count": 6
 }

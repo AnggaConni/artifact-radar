@@ -84,8 +84,36 @@
       "first_observed_at": "2026-12-17T05:13:01.972834Z",
       "last_observed_at": "2026-12-17T05:13:01.972834Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-22T06:01:29.126261Z",
+      "title": "A GREEK POTTERY POMEGRANATE VASE, ATTIC, LATE GEOMETRIC PERIOD, CIRCA 730-700 B.C.",
+      "page_title": "HENRI MATISSE (1869-1954), La Belle Tahitienne",
+      "page_description": "HENRI MATISSE (1869-1954) La Belle Tahitienne linocut, on G. Maillol paper, 1938, signed in pencil, numbered 21/25 (there were also five artist's proofs), with full margins Image: 11 x 7 ¾ in. (280 x 198 mm.) Sheet: 23 ¾ x 15 ¾ in. (605 x 405 mm.)",
+      "image_urls": [
+        "https://www.christies.com/lot-images/6340455/2021/NYR/2021_NYR_19997_0053_000(henri_matisse_la_belle_tahitienne024228).jpg?maxwidth=1200"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "USD",
+      "provenance_excerpt": "",
+      "price_usd": 10000,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Greece",
+      "source_url": "https://www.christies.com/lot/lot-6340455",
+      "final_url": "https://www.christies.com/en/lot/lot-6340455",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "a3a63b6314225dda8b0cf9f8b66fbd4814e5f4ae96c59b527ce5c0818889728f",
+      "etag": "\"mf6w1ve06w675r\"",
+      "last_modified": "",
+      "snapshot_signature": "7c69c218a93bd43ebf9c70636f899f9ca6ac8714432607269d9b46c9c342bbe4",
+      "first_observed_at": "2026-12-22T06:01:29.126261Z",
+      "last_observed_at": "2026-12-22T06:01:29.126261Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-17T05:13:01.972834Z",
-  "snapshot_count": 3
+  "updated_at": "2026-12-22T06:01:29.126261Z",
+  "snapshot_count": 4
 }

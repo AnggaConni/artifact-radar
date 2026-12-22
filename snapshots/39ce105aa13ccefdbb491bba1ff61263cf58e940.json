@@ -84,8 +84,36 @@
       "first_observed_at": "2026-12-17T05:12:51.120214Z",
       "last_observed_at": "2026-12-17T05:12:51.120214Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-22T06:01:19.267603Z",
+      "title": "A JOMON VESSEL , LATE TO FINAL JOMON PERIOD (BC 2000-300)",
+      "page_title": "AN AMERICAN SILVER WATER PITCHER, MARK OF GORHAM MFG. CO., PROVIDENCE, RHODE ISLAND, CIRCA 1860",
+      "page_description": "AN AMERICAN SILVER WATER PITCHER MARK OF GORHAM MFG. CO., PROVIDENCE, RHODE ISLAND, CIRCA 1860 Of vase form, the body embossed and chased with sprays of flowers and foliage linked by entrelac bands, the lower body chased with water leaves, shaped rim applied with guilloche band, lobed loop handle topped with rams head and terminating in bi-furcated scrolls, marked on underside 12 ½ in. (32 cm.) high 47 oz. 8 dwt. (1,474 gr.)",
+      "image_urls": [
+        "https://www.christies.com/lot-images/6250771/2020/NYR/2020_NYR_17810_0439_000(an_american_silver_water_pitcher_mark_of_gorham_mfg_co_providence_rhod072644).jpg?maxwidth=1200"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "USD",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": true,
+      "risk_score": 2,
+      "ai_risk_score": null,
+      "origin_region": "Japan",
+      "source_url": "https://www.christies.com/lot/lot-6250771",
+      "final_url": "https://www.christies.com/en/lot/lot-6250771",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "4cf1991ac343e16f0bc6f493b868e86f7700977199b2e82e59baab6ad1359ec6",
+      "etag": "\"35eqpe5g9r6bsz\"",
+      "last_modified": "",
+      "snapshot_signature": "485513a41dcd36b3a502d4da15c2bef9fe0e72c405a4d2584306826d028662a6",
+      "first_observed_at": "2026-12-22T06:01:19.267603Z",
+      "last_observed_at": "2026-12-22T06:01:19.267603Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-17T05:12:51.120214Z",
-  "snapshot_count": 3
+  "updated_at": "2026-12-22T06:01:19.267603Z",
+  "snapshot_count": 4
 }

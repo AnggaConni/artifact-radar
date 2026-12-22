@@ -144,8 +144,36 @@
       "first_observed_at": "2026-11-10T06:42:20.696042Z",
       "last_observed_at": "2026-12-17T05:12:59.922413Z",
       "observations_seen": 9
+    },
+    {
+      "observed_at": "2026-12-22T06:01:27.501463Z",
+      "title": "African Wooden Man",
+      "page_title": "Chanel Pink White Canvas Leather Cruise Line Tote | Proxibid",
+      "page_description": "Bid in a Proxibid online auction to acquire a Chanel Pink White Canvas Leather Cruise Line Tote Bag from Federal Assets Auctioneers.",
+      "image_urls": [
+        "https://images.proxibid.com/AuctionImages/11062/248112/120-1.JPG"
+      ],
+      "page_price_text": "$1.00",
+      "page_price_currency": "USD",
+      "provenance_excerpt": "operty or its value, and in no event shall be responsible for the correctness of description, genuineness, attribution, provenance, authenticity, authorship, and completeness, condition of property or estimate of value. Any appraisals, Estimates (as defined herein) or evaluations provided are solely for the convenience of the bidder and FAA makes no warranti",
+      "price_usd": 40,
+      "provenance_flag": false,
+      "risk_score": 1,
+      "ai_risk_score": 0,
+      "origin_region": "Unknown",
+      "source_url": "https://www.proxibid.com/Antiques/African-Wooden-Man/lotInformation/78964344",
+      "final_url": "https://www.proxibid.com/lotinformation/78964344/chanel-pink-white-canvas-leather-cruise-line-tote-bag",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "8cbf730b62818d318c978a3008ebeabc856cfd8fb72fb76a3b556cd0827f7e44",
+      "etag": "\"c8dmb0al2wbln1\"",
+      "last_modified": "",
+      "snapshot_signature": "79ca020be94a196a98281c4156d769944bc3bd87be0d387e47cb8d1a2304e939",
+      "first_observed_at": "2026-12-22T06:01:27.501463Z",
+      "last_observed_at": "2026-12-22T06:01:27.501463Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-17T05:12:59.922413Z",
-  "snapshot_count": 5
+  "updated_at": "2026-12-22T06:01:27.501463Z",
+  "snapshot_count": 6
 }

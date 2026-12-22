@@ -88,8 +88,34 @@
       "first_observed_at": "2026-12-17T05:12:50.991686Z",
       "last_observed_at": "2026-12-17T05:12:50.991686Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-22T06:01:19.161102Z",
+      "title": "THREE JOMON VESSELS, THE FIRST AND SECOND, LATE JOMON PERIOD (3200-2400 BC); THE THIRD, FINAL JOMON PERIOD (500-300 BC)",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": true,
+      "risk_score": 2,
+      "ai_risk_score": null,
+      "origin_region": "Japan",
+      "source_url": "https://www.christies.com/lot/lot-6140591",
+      "final_url": "https://www.christies.com/en/lot/lot-6140591",
+      "source_status": "REMOVED",
+      "http_status": 404,
+      "content_hash": "",
+      "etag": "\"1209jn4zy3411rm\"",
+      "last_modified": "",
+      "snapshot_signature": "b74dd589a8cd7e5cc5d25b0d62b2358abffa56dba87a049a004d5cb98dd7bf00",
+      "first_observed_at": "2026-12-22T06:01:19.161102Z",
+      "last_observed_at": "2026-12-22T06:01:19.161102Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-17T05:12:50.991686Z",
-  "snapshot_count": 3
+  "updated_at": "2026-12-22T06:01:19.161102Z",
+  "snapshot_count": 4
 }

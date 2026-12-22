@@ -88,8 +88,34 @@
       "first_observed_at": "2026-12-17T05:12:51.051172Z",
       "last_observed_at": "2026-12-17T05:12:51.051172Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-22T06:01:19.187005Z",
+      "title": "An earthenware vessel with sculptural rim, Late Jomon period (5th - 3rd century BC)",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": true,
+      "risk_score": 2,
+      "ai_risk_score": null,
+      "origin_region": "Japan",
+      "source_url": "https://www.christies.com/lot/lot-6140593",
+      "final_url": "https://www.christies.com/en/lot/lot-6140593",
+      "source_status": "REMOVED",
+      "http_status": 404,
+      "content_hash": "",
+      "etag": "\"dagysutrs611jy\"",
+      "last_modified": "",
+      "snapshot_signature": "784ce3d8f5c711bfae489b03dc59ad6c227c3e46c40f3b3e90f52106de912538",
+      "first_observed_at": "2026-12-22T06:01:19.187005Z",
+      "last_observed_at": "2026-12-22T06:01:19.187005Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-17T05:12:51.051172Z",
-  "snapshot_count": 3
+  "updated_at": "2026-12-22T06:01:19.187005Z",
+  "snapshot_count": 4
 }

@@ -84,8 +84,36 @@
       "first_observed_at": "2026-12-17T05:13:03.294902Z",
       "last_observed_at": "2026-12-17T05:13:03.294902Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-22T06:01:30.228403Z",
+      "title": "A GREEK BRONZE CORINTHIAN HELMET, LATE ARCHAIC TO EARLY CLASSICAL PERIOD, CIRCA 525-475 B.C.",
+      "page_title": "A PAIR OF DIAMOND EAR CLIPS",
+      "page_description": "A PAIR OF DIAMOND EAR CLIPS Each designed as circular-cut diamond scroll, mounted in 18k white gold",
+      "image_urls": [
+        "https://www.christies.com/lot-images/5832729/2014/NYR/2014_NYR_02881_0310_000(a_pair_of_diamond_ear_clips013716).jpg?maxwidth=1200"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "USD",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Greece",
+      "source_url": "https://www.christies.com/lot/lot-5832729",
+      "final_url": "https://www.christies.com/en/lot/lot-5832729",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "18877ed1b40145213dea15af5f9fc2bed344c69a789011b5161916bfb5f3f51b",
+      "etag": "\"mxta53sznk63hz\"",
+      "last_modified": "",
+      "snapshot_signature": "2cd336c2b2c74157dcdb539c9afe8be812292081de12e79e83fd02bb9dce26c4",
+      "first_observed_at": "2026-12-22T06:01:30.228403Z",
+      "last_observed_at": "2026-12-22T06:01:30.228403Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-17T05:13:03.294902Z",
-  "snapshot_count": 3
+  "updated_at": "2026-12-22T06:01:30.228403Z",
+  "snapshot_count": 4
 }
