@@ -59,8 +59,37 @@
       "first_observed_at": "2026-12-22T06:01:18.341637Z",
       "last_observed_at": "2026-12-22T06:01:18.341637Z",
       "observations_seen": 1
+    },
+    {
+      "observed_at": "2026-12-27T04:58:26.057039Z",
+      "title": "Islamists have destroyed one-tenth of Timbuktu's ancient manuscripts, UN finds",
+      "page_title": "Islamists have destroyed one-tenth of Timbuktu's ancient manuscripts, UN finds - The World from PRX",
+      "page_description": "Around 4,000 manuscripts that were being stored in the fabled city of Timbuktu have been damaged.",
+      "image_urls": [
+        "https://theworld.org/stories/2016/07/30/islamists-have-destroyed-one-tenth-timbuktus-ancient-manuscripts-un-finds/opengraph-image-4sfyfi?514e53686d3cb4cf",
+        "https://theworld.org/stories/2016/07/30/islamists-have-destroyed-one-tenth-timbuktus-ancient-manuscripts-un-finds/twitter-image-4sfyfi?34cafdf2ead50519"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 3,
+      "ai_risk_score": null,
+      "origin_region": "Mali, Timbuktu",
+      "source_url": "https://www.pri.org/stories/2016-07-30/islamists-have-destroyed-one-tenth-timbuktus-ancient-manuscripts-un-finds",
+      "final_url": "https://theworld.org/stories/2016/07/30/islamists-have-destroyed-one-tenth-timbuktus-ancient-manuscripts-un-finds",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "3697b199db9120b14c861324ae6533da0f4ff9c6fcdaeed38fc443d1f85746bd",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "d59920c13f4f728c86ec637b67afd6dfa11e946f07b98051eed3801ec21ea4c7",
+      "first_observed_at": "2026-12-27T04:58:26.057039Z",
+      "last_observed_at": "2026-12-27T04:58:26.057039Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-22T06:01:18.341637Z",
-  "snapshot_count": 2
+  "updated_at": "2026-12-27T04:58:26.057039Z",
+  "snapshot_count": 3
 }

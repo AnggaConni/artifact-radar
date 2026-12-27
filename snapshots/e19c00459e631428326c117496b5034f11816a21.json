@@ -106,10 +106,10 @@
       "last_modified": "",
       "snapshot_signature": "ede916b48c40d2ad595bd587c9529cfd45dac92f7697ff0e9aada3ca3ef97fdb",
       "first_observed_at": "2026-12-04T00:30:11.112231Z",
-      "last_observed_at": "2026-12-22T06:01:20.526851Z",
-      "observations_seen": 5
+      "last_observed_at": "2026-12-27T04:58:29.191869Z",
+      "observations_seen": 6
     }
   ],
-  "updated_at": "2026-12-22T06:01:20.526851Z",
+  "updated_at": "2026-12-27T04:58:29.191869Z",
   "snapshot_count": 4
 }

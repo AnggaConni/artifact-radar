@@ -82,8 +82,34 @@
       "first_observed_at": "2026-11-19T06:44:09.290083Z",
       "last_observed_at": "2026-12-22T06:01:24.335022Z",
       "observations_seen": 8
+    },
+    {
+      "observed_at": "2026-12-27T04:58:34.845790Z",
+      "title": "Akan gold weight in the shape of a cannon",
+      "page_title": "| Royal Museums Greenwich",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "est space photography competition \n     \n       \n       \n         \n       \n        Time machines: chronometers from the collection   \n       Putting our new Beagle chronometer into context  \n     \n       \n       \n         \n       \n        Year in review: 2026 in space and astronomy   \n       From humans flying around the Moon to a spectacular partial solar e",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 1,
+      "ai_risk_score": 0,
+      "origin_region": "Ghana and Ivory Coast (Akan peoples)",
+      "source_url": "https://www.rmg.co.uk/collections/objects/rmgc-object-100000",
+      "final_url": "https://www.rmg.co.uk/collections/objects/rmgc-object-100000",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "137668945ed9b62faba926af95fede9a75bb6e25bd20d2bb9fda5b313b4d9e46",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "1acd21e4ab6d36e3319d5cd14aa9b3f72342b1fa27f2b0c30c5061e5c3cd8c5a",
+      "first_observed_at": "2026-12-27T04:58:34.845790Z",
+      "last_observed_at": "2026-12-27T04:58:34.845790Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-22T06:01:24.335022Z",
-  "snapshot_count": 3
+  "updated_at": "2026-12-27T04:58:34.845790Z",
+  "snapshot_count": 4
 }
