@@ -134,8 +134,34 @@
       "first_observed_at": "2026-12-04T00:30:16.221361Z",
       "last_observed_at": "2026-12-27T04:58:35.518142Z",
       "observations_seen": 6
+    },
+    {
+      "observed_at": "2026-12-31T05:39:54.611913Z",
+      "title": "Prehistoric Spiraling Thai Ban Chiang Pottery Vessel | 1498460 | Zentner Collection",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Thailand",
+      "source_url": "https://www.zentnercollection.com/products/prehistoric-spiraling-thai-ban-chiang-pottery-vessel-1498460",
+      "final_url": "https://www.zentnercollection.com/products/prehistoric-spiraling-thai-ban-chiang-pottery-vessel-1498460",
+      "source_status": "ACTIVE",
+      "http_status": 202,
+      "content_hash": "",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "db319bf9c7975ec486594620d05be9616645fc585df8c3eb597db4ee152ca904",
+      "first_observed_at": "2026-12-31T05:39:54.611913Z",
+      "last_observed_at": "2026-12-31T05:39:54.611913Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-27T04:58:35.518142Z",
-  "snapshot_count": 5
+  "updated_at": "2026-12-31T05:39:54.611913Z",
+  "snapshot_count": 6
 }

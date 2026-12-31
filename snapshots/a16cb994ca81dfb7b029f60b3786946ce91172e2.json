@@ -422,10 +422,10 @@
       "last_modified": "Tue, 22 Dec 2026 21:46:02 GMT",
       "snapshot_signature": "a24f012d1197e6fb332e228293fbf749ff97dcfa3af1c7ba2c8120087f419e0d",
       "first_observed_at": "2026-12-27T04:58:24.683875Z",
-      "last_observed_at": "2026-12-27T04:58:24.683875Z",
-      "observations_seen": 1
+      "last_observed_at": "2026-12-31T05:39:41.155068Z",
+      "observations_seen": 2
     }
   ],
-  "updated_at": "2026-12-27T04:58:24.683875Z",
+  "updated_at": "2026-12-31T05:39:41.155068Z",
   "snapshot_count": 12
 }

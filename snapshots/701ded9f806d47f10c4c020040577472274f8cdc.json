@@ -58,8 +58,36 @@
       "first_observed_at": "2026-12-22T06:01:30.465481Z",
       "last_observed_at": "2026-12-27T04:58:43.700592Z",
       "observations_seen": 2
+    },
+    {
+      "observed_at": "2026-12-31T05:40:00.808913Z",
+      "title": "Collection unlocked: The Coins of the Kingdom of Aksum from the Early 4th to the Early 7th Century A.D.",
+      "page_title": "MK-ATW-KHM | Karolinger: Karl der Große (768–814) ca. 793–812",
+      "page_description": "Munzsammlung, Kunsthistorischen Museum Wien",
+      "image_urls": [
+        "mk-edit/images/n15/15308/vs_org.jpg"
+      ],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": true,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Ethiopia (Aksum), South Yemen (acquisition location for a portion)",
+      "source_url": "https://www.ikmk.at/object?id=AKSUM",
+      "final_url": "https://www.ikmk.at/object?id=AKSUM",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "0878972250b60630e54cbe9980eeb311764472bc41b2fa5aaf112b62021dcf2b",
+      "etag": "",
+      "last_modified": "Thu, 31 Dec 2026 05:40:01 GMT",
+      "snapshot_signature": "ceb63cfe9f48c3e6020bb0f9dba2ac6ba6ab3b15d8b1c0dc7f0877fbb289f5e9",
+      "first_observed_at": "2026-12-31T05:40:00.808913Z",
+      "last_observed_at": "2026-12-31T05:40:00.808913Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-27T04:58:43.700592Z",
-  "snapshot_count": 2
+  "updated_at": "2026-12-31T05:40:00.808913Z",
+  "snapshot_count": 3
 }

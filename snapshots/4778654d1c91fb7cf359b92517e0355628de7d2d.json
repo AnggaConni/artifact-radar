@@ -30,8 +30,34 @@
       "first_observed_at": "2026-10-20T04:13:12.354360Z",
       "last_observed_at": "2026-12-27T04:58:41.123503Z",
       "observations_seen": 16
+    },
+    {
+      "observed_at": "2026-12-31T05:39:58.735620Z",
+      "title": "Getty Museum announces acquisition of two superb Greek and Roman Ancient works",
+      "page_title": "",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": false,
+      "risk_score": 2,
+      "ai_risk_score": 0,
+      "origin_region": "Greece",
+      "source_url": "https://artdaily.cc/news/88008/Getty-Museum-announces-acquisition-of-two-superb-Greek-and-Roman-Ancient-works",
+      "final_url": "",
+      "source_status": "UNAVAILABLE",
+      "http_status": null,
+      "content_hash": "",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "5ebc163b096fd0d9e0684f91f8a3ef40be2303c984191c1f1684bd04932341d2",
+      "first_observed_at": "2026-12-31T05:39:58.735620Z",
+      "last_observed_at": "2026-12-31T05:39:58.735620Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-27T04:58:41.123503Z",
-  "snapshot_count": 1
+  "updated_at": "2026-12-31T05:39:58.735620Z",
+  "snapshot_count": 2
 }

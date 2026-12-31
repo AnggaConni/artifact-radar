@@ -384,10 +384,10 @@
       "last_modified": "",
       "snapshot_signature": "92c5980bbe91f6d257fdafae2fb42600a76303fc91d52b147b7a96d51d3aec16",
       "first_observed_at": "2026-12-22T06:01:26.693817Z",
-      "last_observed_at": "2026-12-27T04:58:38.097191Z",
-      "observations_seen": 2
+      "last_observed_at": "2026-12-31T05:39:56.254970Z",
+      "observations_seen": 3
     }
   ],
-  "updated_at": "2026-12-27T04:58:38.097191Z",
+  "updated_at": "2026-12-31T05:39:56.254970Z",
   "snapshot_count": 12
 }

@@ -86,8 +86,34 @@
       "first_observed_at": "2026-12-22T06:01:26.180110Z",
       "last_observed_at": "2026-12-27T04:58:37.280890Z",
       "observations_seen": 2
+    },
+    {
+      "observed_at": "2026-12-31T05:39:55.773697Z",
+      "title": "NY Times Highlights Experts' Distrust of Ancient Kylix Reassembled from Fragments",
+      "page_title": "One moment, please...",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 1000000,
+      "provenance_flag": true,
+      "risk_score": 0,
+      "ai_risk_score": 0,
+      "origin_region": "Ancient Greece",
+      "source_url": "https://www.thenationalherald.com/ny-times-highlights-experts-distrust-of-ancient-kylix-reassembled-from-fragments/",
+      "final_url": "https://www.thenationalherald.com/ny-times-highlights-experts-distrust-of-ancient-kylix-reassembled-from-fragments",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "2991863ae70c1a582bdd963d0350ac61f546f8a29ed2526ac26ea7622653529c",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "17dd69114e676c4cf7b9095c13848d597121b8dfd5a0b0687b305c6707b7fca4",
+      "first_observed_at": "2026-12-31T05:39:55.773697Z",
+      "last_observed_at": "2026-12-31T05:39:55.773697Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-27T04:58:37.280890Z",
-  "snapshot_count": 3
+  "updated_at": "2026-12-31T05:39:55.773697Z",
+  "snapshot_count": 4
 }

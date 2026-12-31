@@ -116,8 +116,36 @@
       "first_observed_at": "2026-12-22T06:01:27.535343Z",
       "last_observed_at": "2026-12-27T04:58:39.278816Z",
       "observations_seen": 2
+    },
+    {
+      "observed_at": "2026-12-31T05:39:57.195690Z",
+      "title": "African Tribal carved wooden artifact, Dogon or Fang Styles - Approx 6 ft",
+      "page_title": "Queen Elizabeth II by Sunday B. Morning | Proxibid",
+      "page_description": "Bid in a Proxibid online auction to acquire a Queen Elizabeth II by Sunday B. Morning from Federal Assets Auctioneers.",
+      "image_urls": [
+        "https://images.proxibid.com/AuctionImages/11062/248112/126-1.JPG"
+      ],
+      "page_price_text": "$1.00",
+      "page_price_currency": "USD",
+      "provenance_excerpt": "re and Ticket Orlando, Florida, Polk Theatre 2004-2005 Performing Art Serie...   $5.00            44d 11h Left    Royal Provenance George VI English Sterling Silver Jug & Bowl Gifted by Queen Mary to Prince William   $100.00            13d 21h Left    Gold Coast 2018 Commonwealth Games Coin Cover & Travel Maps (11-Pc Lot)   $1.00            16d 8h Left    A ",
+      "price_usd": 1,
+      "provenance_flag": false,
+      "risk_score": 1,
+      "ai_risk_score": 0,
+      "origin_region": "Unknown",
+      "source_url": "https://www.proxibid.com/Art/Sculptures/African-Tribal-carved-wooden-artifact-Dogon-or-Fang-Styles-Approx-6-ft/lotInformation/78964350",
+      "final_url": "https://www.proxibid.com/lotinformation/78964350/queen-elizabeth-ii-by-sunday-b-morning",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "9a4d4f9bd1cac3199e34b0495528fe3c8333707682e38ad436c51364cad02827",
+      "etag": "\"h3whyoe0bzaz7m\"",
+      "last_modified": "",
+      "snapshot_signature": "1ed7d40591f11c1fd4ba4f04a700a504c4a67f2d1f897805251ec2a1cec5557d",
+      "first_observed_at": "2026-12-31T05:39:57.195690Z",
+      "last_observed_at": "2026-12-31T05:39:57.195690Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-27T04:58:39.278816Z",
-  "snapshot_count": 4
+  "updated_at": "2026-12-31T05:39:57.195690Z",
+  "snapshot_count": 5
 }

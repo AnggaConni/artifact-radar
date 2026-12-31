@@ -86,8 +86,34 @@
       "first_observed_at": "2026-12-04T00:30:07.045070Z",
       "last_observed_at": "2026-12-27T04:58:24.096151Z",
       "observations_seen": 6
+    },
+    {
+      "observed_at": "2026-12-31T05:39:40.979571Z",
+      "title": "The giant Bronze Age ritual dagger found in a field in Norfolk",
+      "page_title": "One moment, please...",
+      "page_description": "",
+      "image_urls": [],
+      "page_price_text": "",
+      "page_price_currency": "",
+      "provenance_excerpt": "",
+      "price_usd": 0,
+      "provenance_flag": true,
+      "risk_score": 3,
+      "ai_risk_score": null,
+      "origin_region": "Bronze Age (Norfolk, England)",
+      "source_url": "https://museumcrush.org/the-giant-bronze-age-ritual-dagger-found-in-a-field-in-norfolk",
+      "final_url": "https://museumcrush.org/the-giant-bronze-age-ritual-dagger-found-in-a-field-in-norfolk",
+      "source_status": "ACTIVE",
+      "http_status": 200,
+      "content_hash": "d39494fe87ea263c23350c7c5d702d40803064a9437a50305615ba162fee51a7",
+      "etag": "",
+      "last_modified": "",
+      "snapshot_signature": "9c704f28e4d7e501e4bc8c7e4080e86f9248cacfb88f744d954e703a91e9941b",
+      "first_observed_at": "2026-12-31T05:39:40.979571Z",
+      "last_observed_at": "2026-12-31T05:39:40.979571Z",
+      "observations_seen": 1
     }
   ],
-  "updated_at": "2026-12-27T04:58:24.096151Z",
-  "snapshot_count": 3
+  "updated_at": "2026-12-31T05:39:40.979571Z",
+  "snapshot_count": 4
 }
